@@ -23,4 +23,10 @@ On this week we perform the ideas for it, as I told on the first question cause 
 > > > Were there any obstacles along the way?
 The only obstacles on here that I recognize is the different perspectives on the team situation cause at the end everyone has a different idea
 
-
+Juan Andrés Montoya Galeano:
+> > > What did you do last week?
+Analize pros and cons for every presented idea according to my criteria to then share with the rest od the group.
+> > > What are you going to do this week?
+Bring to attention different potential issues with the chosen project in order to prepare accordingly in advance.
+> > > Were there any obstacles along the way?
+What troubled me the most is the fact that, it being just an idea at the moment, it’s not possible to completely predict all obstacles that could arise in the development process. Some of these might even be impasses.
