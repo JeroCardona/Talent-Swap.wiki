@@ -1,4 +1,10 @@
 Jerónimo Cardona Osorio:
+What did you do last week?
+With my colleagues we managed to create the vision board for our product.
+What are you going to do this week?
+Define the functional requirements of our system, in my individual case I will make 5 requirements following the recommended syntax for it.
+Were there any obstacles along the way?
+I didn't have any particular obstacles
 
 Valentina Girado Noreña:
 What did you do last week?
