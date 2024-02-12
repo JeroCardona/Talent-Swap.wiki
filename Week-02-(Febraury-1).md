@@ -7,6 +7,12 @@ With an established general vision, together with my colleagues we will build th
 As an obstacle, I found the need to define a realistic scope to achieve with our project.
 
 Valentina Giraldo Noreña:
+> > > What did you do last week?
+I was inquiring about the needs of the project and also, I was informing myself about the people who would benefit and to whom it would be useful to implement it and with what objective.
+> > > What are you going to do this week?
+I also defined the vision board and what it entails, in order to delimit certain characteristics of the project to be carried out.
+> > > Were there any obstacles along the way?
+There were no relevant ones, but defining in a correct way and with new practices and information was a bit new, but not an obstacle.
 
 Veronica Zapata Vargas:
 > > > What did you do last week?
