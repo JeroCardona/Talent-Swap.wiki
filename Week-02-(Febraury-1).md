@@ -15,3 +15,11 @@ On last week we suggest some project ideas on the team, the one that was mine it
 On this week, as we already know the project that we are going to do during the semester, I just go ahead and focus on the vision board for this project so we can have a better situation on there and to understand a little more the OPN that we have as a team with this project
 > > > Were there any obstacles along the way?
 There is no obstacle yet, we can perform a great job as a team and there are a good communication between us. Also, the project is the interest of all of us
+
+Juan Andrés Montoya Galeano:
+> > > What did you do last week?
+Conclude the idea for the project and “shape” the idea in my mind to make it evolve from a simple concept.
+> > > What are you going to do this week?
+Discuss the vision, reach, target demographic, objectives, and characteristics of our project and express it on the Vision Board.
+> > > Were there any obstacles along the way?
+“Product” and “Business goals” are particularly difficult fields to answer for me. I feel like I don’t have enough experience or knowledge to go beyond intuition when constructing my ideas on these two subjects.
