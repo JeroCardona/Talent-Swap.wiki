@@ -5,8 +5,8 @@
 * >AFTER entering the web application the platform SHALL DISPLAY all the available exchange vacancies incluiding the details of each one
 * >Company profile SHALL INCLUDE fields FOR industry, size, location, AND areas of interest. 
 * >The platform SHALL  IMPLEMENT an algorithm TO match employees with companies based ON qualifications, skills, AND company needs. 
-* >Users SHALL BE ABLE TO SEAARCH for companies OR employees using advanced search AND filtering options. 
-* >Filters SHALL INCLUDE industry, location, expertise, company size, etc. 
+* >Users SHALL BE ABLE TO SEARCH for companies OR employees using advanced search AND filtering options. 
+* >The company user SHALL BE ABLE TO UPLOAD the vacancies that their  company has available for an exchange.
 * >All user data SHALL BE securely stored AND comply with relevant data protection regulations.
 * >The platform SHALL FACILITATE seamless communication BETWEEN users and companies, PROVIDING a platform for ongoing interaction and negotiation throughout the exchange process.
 * >Users SHALL HAVE the option TO UPLOAD AND REVIEW contracts OR agreements tailored to the specific needs of both parties involved in the exchange.
