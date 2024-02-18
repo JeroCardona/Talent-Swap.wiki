@@ -113,7 +113,7 @@ Connects the database directly to the user via messages. Linked to both Data Int
 
 ## 3.3. Usability requirements
 
-- WHEN navigating the platform, it SHOULD BE intuitive and simple, with a logical STRUCTURE consistent with current platform models.
+- WHEN navigating the platform, it SHOULD BE intuitive and simple, with a logical structure consistent with current platform models.
 
 - DURING THE USE of the web site the design SHALL MINIMIZE the occurrence of errors by users, through clarity of instructions, prevention of undesired 
   actions and ease of correction in case of errors.
@@ -129,9 +129,27 @@ Connects the database directly to the user via messages. Linked to both Data Int
 
 ## 3.4. Performance requirements
 
-- Verónica
+- The TalentSwap system SHALL RESPOND to user login requests WITHIN 3 seconds under normal load conditions. 
+
+- Profile pages on TalentSwap SHALL LOAD in under 2 seconds on average, ACROSS different devices and browsers. 
+
+- The TalentSwap platform SHALL SUPPORT a minimum of 200 simultaneous user sessions DURING peak usage hours. 
+
+- TalentSwap SHALL ACHIEVE a minimum uptime of 99.5% per month, EXCLUDING scheduled maintenance windows. 
+
+- The system SHALL SUPPORT a minimum of 50 concurrent user registrations and logins WITHOUT performance degradation. 
 
 ## 3.5. Logical database requirements
+
+- All user profiles in the database SHALL HAVE a unique email address to ensure data integrity AND prevent duplicate accounts. 
+
+- The system SHALL VALIDATE user input against predefined data validation rules BEFORE storing it in the database. 
+
+- Passwords stored in the database SHALL BE encrypted using industry-standard encryption algorithms TO protect sensitive user information. 
+
+- TalentSwap administrators SHALL HAVE the ability to query user data stored in the database TO generate reports AND analyze user activity. 
+
+- Indexes SHALL BE created on columns used in search and filtering operations TO improve query execution times AND minimize database load. 
 
 ## 3.6. Design constraints
 
