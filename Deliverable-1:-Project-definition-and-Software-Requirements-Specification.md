@@ -2,7 +2,20 @@
 
 ## 1.1. Purpose
 
-- Verónica
+TalentSwap’s goal is to aid in the advancement of humanity. Break down stigmas about confidentiality and selfishness and replace them with a spark of innovation and the hope for collective advancement.
+
+It stems from the recognition of untapped potential linked to collaboration and knowledge sharing from one company to another and viceversa. Several specific reasons call for the development of TalentSwap:
+
+- Businesses often have a difficult time finding the specific abilities needed to address ever-growing market demands. TalentSwap provides a platform for companies to build their desired workforce skillset by facilitating the exchange of talent with complementary knowledge and experience a different business might possess.
+
+- Innovation thrives in environments where diverse opinions collide. By facilitating talent exchange, TalentSwap encourages the interchange of ideas and fosters a culture of innovation.
+
+- TalentSwap offers employees opportunities to broaden their skill sets, gain exposure to different industries, and expand their professional networks. TalentSwap not only boosts people’s growth as a group but also helps build up the individual.
+
+- Collaboration is essential for addressing complex challenges and driving collective progress. TalentSwap promotes collaboration by encouraging businesses to work together, share resources, and learn from each other's experiences and best practices.
+
+- TalentSwap provides a platform for businesses to engage with a diverse range of associates, including companies of different sizes, industries, and locations. This promotes diversity and inclusion within the business ecosystem.
+
 
 ## 1.2. Scope
 
