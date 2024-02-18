@@ -70,9 +70,11 @@ This project scope establishes a clear basis for the development and implementat
 ### 1.3.1. Product perspective
 
 TalentSwap is an independent web-based platform. The platform utilizes technologies like Django, for server-side logic, data processing and communication with the database; Bootstrap, an easy-to-create and easy-to-understand tool for both developer and user respectively, to ensure compatibility across devices and screen sizes; MySQL as the database to store and manage user data, company profiles, employee information and collaboration records; and GitHub, as the version control system to manage the source code, track changes, and collaborate on development efforts among team members.
+<br/>
 The most important interaction between these elements, is the one between MySQL and Django. Django takes charge of displaying and executing functions based on information stored in the database, which is, simultaneously, in constant change and expansion. Bootstrap masks the directive already given by Django, to make it easier on the eyes of the consumer, which is just as important. A digestible, straight forward non-polluting interface. Github not only allows the team to impose order in the development stages, ultimately allowing for a smoother and faster production, but also highlights the importance of transparency.
 
 ### 1.3.2. Product functions
+- ???
 ### 1.3.3. User characteristics
 
 The target audience for TalentSwap encompasses businesses, big or small, alongside individuals seeking to present themselves as candidates for Talent Exchange opportunities. No predetermined educational, experiential, or are of expertise requirements are imposed on its users. Companies have the freedom to specify the areas in which they seek talent exchange, including software development, marketing, human resources, security, construction, carpentry, or rug making. Additionally, participating businesses posses full authority to determine the extent to which disabilities of potential candidates may influence the exchange process.
