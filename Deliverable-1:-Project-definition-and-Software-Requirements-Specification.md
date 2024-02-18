@@ -20,11 +20,16 @@ It stems from the recognition of untapped potential linked to collaboration and 
 ## 1.2. Scope
 
 > a) Product Name:
-Talent Swap Platform (Talent Swap Platform):A Python and Django based web platform that facilitates the exchange of talent between workers and companies.
+
+Talent Swap: A Python and Django based web platform that facilitates the exchange of talent between workers and companies.
 
 > b) Product Features:
+
+
 The Talent Swap platform will enable users (workers and companies) to exchange talents with each other in a transparent and efficient manner.
 Key functions will include:
+
+
 * Post and search for vacancies: Companies can post available vacancies and workers can search and apply for vacancies that match their skills and experience.
 * Profile management: Users can create detailed profiles that highlight their skills, experience and preferences.
 * Messaging and chat: Users can communicate with each other through integrated messaging and chat to discuss specific details of vacancies and agree on terms.
@@ -32,19 +37,32 @@ Key functions will include:
 * Reporting and analytics: The platform will provide reporting and analytics tools for users to evaluate the performance of exchanges and gain insights into labor market trends.
 
 > c) Software Application:
+
+
 The Talent Swap platform will be applied in business and work environments, connecting companies and workers from diverse industries and geographic regions.
+
+
 > Benefits:
+
 * Facilitates the exchange of talent between companies, fostering collaboration and mutual learning.
 * Enables workers to access career development opportunities and diverse work experiences.
 * Helps companies meet their talent needs in a flexible and efficient manner.
+
 > Objectives and Goals:
+
 * Connect workers with job opportunities.
 * Improve efficiency in the recruitment process.
 * Foster collaboration and learning between companies and workers.
 
 > d) Consistency with Higher Level Specifications:
+
 The scope of the Talent Swap project is aligned with the company's vision and strategic objectives, as well as with the needs identified in the current labor market.
 Higher level specifications, such as business strategy and market requirements, have been taken into account to define the key functions and features of the product.
+
+
+
+
+
 
 This project scope establishes a clear basis for the development and implementation of the Talent Swap platform, ensuring that all stakeholders have a clear understanding of the product's objectives, functions and benefits.
 
