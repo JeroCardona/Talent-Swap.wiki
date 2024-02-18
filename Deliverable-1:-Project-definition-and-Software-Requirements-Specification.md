@@ -46,13 +46,13 @@ The sole mandatory characteristic, for both businesses and employees, is a desir
 
 # 3. Specific requirements
 
-* FR01. The platform SHALL SUPPORT user authentication incluiding sign-up functionality.
+* FR01. The platform SHALL SUPPORT user authentication including sign-up functionality.
 
 * FR02. WHILE user is registering the platform SHALL PROVIDE the user WITH THE ABILITY TO record their academic AND employment information especially their work interests.
 
 * FR03. The company user SHALL BE ABLE TO UPLOAD the vacancies that their company has available for an exchange.
 
-* FR04. AFTER entering the web application the platform SHALL DISPLAY all the available exchange vacancies incluiding the details of each one
+* FR04. AFTER entering the web application the platform SHALL DISPLAY all the available exchange vacancies including the details of each one
 
 * FR05. AFTER the user finishes their registration the platform SHALL BE ABLE TO send TOWARDS TO the database the user's profile
 
@@ -72,7 +72,20 @@ The sole mandatory characteristic, for both businesses and employees, is a desir
 
 ## 3.1. External interfaces
 
-- Juan Andrés
+### User Interface:
+
+The forefront of TalentSwap. Direct interactions from users. It’s purpose is to capture user inputs and display required information, which means it’s comprised of a two-way communication system. Inputs from the user, like searching for a specific vacancy in the searchbar, or clicking an already displayed vacancy for more detailed information, outputting to the system, only for the system to output the required information back to the user. 
+
+Going a little more indepth on the searchbar function, it’ll have a limit of 50 characters, no matter the type, with communication as quick as the connection with MySQL allows, which ties it to the Data Interface.
+
+### Data Interface:
+
+Serves the purpose of storing user information, such as emails, passwords, certificates, photos, as well as active posts on the platform. Recieves it’s input in two ways: the first, is user registration or modification. A new account is created or modified, and it’s information is stored in the database. The second, are user or company offers and vacancies. Login info is exclusively available to it’s owner, and offers are publicly available, which also acts as the Data Interface output toward the User Interface, ideally as fast as MySQL allows. The user has no direct access to this interface. 
+
+### Communication Interface:
+
+Connects the database directly to the user via messages. Linked to both Data Interface and User Interface, for this reason. Sends alerts to the user’s email about accepted or potentially relevant offers, and popup messages or live notifications in case the user is online at the time.
+
 
 ## 3.2. Functions
 
