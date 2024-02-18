@@ -26,5 +26,34 @@
 
 - Verónica
 
+# 2. References
 
+- Todos
 
+# 3. Specific requirements
+
+- Valentina
+
+## 3.1. External interfaces
+
+- Juan Andrés
+
+## 3.2. Functions
+
+- Jerónimo
+
+## 3.3. Usability requirements
+
+- Valentina
+
+## 3.4. Performance requirements
+
+- Verónica
+
+## 3.5. Logical database requirements
+
+## 3.6. Design constraints
+
+# 4. Video
+
+# 5. Project management
