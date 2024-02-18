@@ -78,7 +78,19 @@ The sole mandatory characteristic, for both businesses and employees, is a desir
 
 ## 3.3. Usability requirements
 
-- Valentina
+- WHEN navigating the platform, it SHOULD BE intuitive and simple, with a logical STRUCTURE consistent with current platform models.
+
+- DURING THE USE of the web site the design SHALL MINIMIZE the occurrence of errors by users, through clarity of instructions, prevention of undesired 
+  actions and ease of correction in case of errors.
+
+- WHILE navigating within the system, the platform SHALL ALLOW users to discover new features and options easily.
+
+- DURING USE of the platform design elements, such as buttons, menus and colors, SHOULD BE consistent throughout the application or website so that users 
+  can anticipate behavior.
+
+- WHILE browsing the web page the response time of the system to the user's actions SHOULD BE fast and satisfactory, avoiding long loading, waiting or 
+  processing times.
+
 
 ## 3.4. Performance requirements
 
