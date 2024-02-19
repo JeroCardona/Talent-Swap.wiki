@@ -201,6 +201,9 @@ Connects the database directly to the user via messages. Linked to both Data Int
 
 ## 3.6. Design constraints
 
+-???
+
 # 4. Video
 
 # 5. Project management
+[Github Repository](https://github.com/JeroCardona/Talent-Swap)
