@@ -80,9 +80,72 @@ The most important interaction between these elements, is the one between MySQL 
 The target audience for TalentSwap encompasses businesses, big or small, alongside individuals seeking to present themselves as candidates for Talent Exchange opportunities. No predetermined educational, experiential, or are of expertise requirements are imposed on its users. Companies have the freedom to specify the areas in which they seek talent exchange, including software development, marketing, human resources, security, construction, carpentry, or rug making. Additionally, participating businesses posses full authority to determine the extent to which disabilities of potential candidates may influence the exchange process.
 
 The sole mandatory characteristic, for both businesses and employees, is a desire to grow professionally within their respective industries and a level of openness to share their expertise with others.
+
 ### 1.3.4. Limitations
 
-- Jerónimo
+> a) Regulatory Policies:
+
+Local, regional or international labor regulations may impose restrictions on how talent exchanges can be made and what information must be included in contracts.
+
+> b) Hardware Limitations:
+
+Depending on the technological infrastructure available (our personal computers and electronic resources), there may be limitations in terms of processing capacity, data storage and availability of communication networks.
+
+> c) Interfaces with other Applications:
+
+Integration with existing human resources systems in the participating companies might require the implementation of specific interfaces and compliance with data exchange standards.
+
+> d) Parallel Operation:
+
+The platform must be able to handle multiple talent exchanges simultaneously without compromising system performance or stability.
+
+> e)Audit Functions:
+
+Audit functions will be determined to track and record all interactions and transactions within the platform, ensuring traceability and transparency.
+
+> f) Control Functions:
+
+Appropriate controls must be established to ensure authentication, authorization and protection of sensitive user and company data.
+
+> g) Signal Handshake Protocols:
+
+Handshake protocols must be defined and followed to ensure reliable communication between users and the platform, such as:
+
+* Reliability of Communication: Robust handshake protocols must be implemented that ensure reliable communication between users and the platform, minimizing data loss and ensuring the correct delivery of messages.
+* Transmission Efficiency: Handshake protocols must be efficient in terms of bandwidth and response time, guaranteeing fast transmission without unnecessary excesses.
+* Error Handling: Mechanisms should be established for the detection and handling of errors during the handshake, ensuring that any problems are identified and addressed in a timely manner.
+* Communication Security: Security in data transmission is essential. Encryption measures must be implemented to protect the integrity and confidentiality of the information transmitted during the handshake.
+* Compatibility: Handshake protocols must be compatible with a variety of devices and network environments to ensure a consistent user experience.
+* Scalability: They must be designed to be scalable and able to handle an increase in workload as the number of users and transactions grows.
+* Interrupt Resilience: Protocols must be resistant to interruptions and able to recover from unexpected events, such as connection loss or reboots.
+* Clear Documentation: Clear and complete documentation on the implemented handshake protocols should be provided to facilitate the integration of other applications and services.
+
+> h) Quality Requirements:
+
+
+Quality requirements must be established, including:
+
+
+* System Reliability: The platform must be highly reliable, with a 99.9% availability rate to ensure that users can access and use the platform when they need it.
+* Data Accuracy: The accuracy of the information on the platform must be guaranteed, minimizing errors in the presentation of vacancies, user profiles and contractual details.
+* Response time: The platform's response time to user actions, such as searching for and applying for vacancies, should be fast, ideally within 2 seconds, to provide a seamless experience.
+* Data Security: Data security is paramount. Robust encryption, authentication, and authorization measures must be implemented to protect sensitive user and business information.
+* Scalability: The platform must be scalable to handle sustained growth in users and vacancies without significant performance degradation.
+* Usability: The user interface should be intuitive and easy to use, ensuring that users can navigate and use the platform without difficulties.
+* Regulatory Compliance: The platform must comply with all labor regulations and data protection regulations in the jurisdictions in which it operates.
+
+
+> i) Criticality of the Application:
+
+The Talent Swap platform is critical to the business operations of participating companies and must be available and functioning reliably at all times.
+
+> j) Safety and Security Considerations:
+
+Robust security measures must be implemented to protect sensitive user information, ensure data integrity, and prevent unauthorized access.
+
+> k) Physical/Mental Considerations:
+
+Accessibility needs must be taken into account to ensure that the platform is accessible to people with physical or mental disabilities.
 
 ## 1.4. Definitions
 
