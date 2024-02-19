@@ -86,7 +86,30 @@ The sole mandatory characteristic, for both businesses and employees, is a desir
 
 ## 1.4. Definitions
 
-- Verónica
+- **Algorithm**: A set of step-by-step instructions for solving a problem or performing a task.
+- **Bootstrap**: A front-end framework used to create responsive and user-friendly web interfaces.
+- **Columns**: The vertical divisions in a database table that represent different types of data.
+- **Data Validation Rules**: Criteria used to ensure that data entered into a system meets specified requirements or standards.
+- **Database**: A structured collection of data stored electronically in a computer system.
+- **Django**: A high-level Python web framework used to build web applications quickly and efficiently.
+- **Encryption**: The process of converting data into a code to prevent unauthorized access.
+- **Execution Time**: The amount of time it takes for a program or process to complete its task.
+- **Function**: A set of instructions that performs a specific task or calculation.
+- **GitHub**: A web-based platform used for version control and collaboration on software development projects.
+- **Inputs**: Data provided to a system or program for processing.
+- **Interface**: A point of interaction between components of a system, such as a user interface for interacting with software.
+- **Live Notifications**: Real-time alerts or messages that inform users about events or updates.
+- **MySQL**: An open-source relational database management system used for storing and managing data.
+- **Output**: The result or outcome produced by a system or process.
+- **Popup Messages**: Small windows that appear on a screen to display information or notifications.
+- **Python**: A high-level programming language known for its simplicity and readability.
+- **Query**: A request for information from a database or data source.
+- **Requests**: Actions or commands made by users or systems to retrieve or manipulate data.
+- **Response Time**: The time it takes for a system to respond to a user request or input.
+- **Search and Filtering Operations**: Techniques used to find and narrow down relevant information within a dataset.
+- **System**: A set of interconnected components or elements working together to achieve a common goal.
+- **Uptime**: The amount of time a system or service is available and operational.
+- **User Authentication**: The process of verifying the identity of a user accessing a system or application.
 
 # 2. References
 
