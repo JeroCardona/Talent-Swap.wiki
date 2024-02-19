@@ -178,7 +178,11 @@ Accessibility needs must be taken into account to ensure that the platform is ac
 
 # 2. References
 
-- Todos
+Swap de Talentos, una iniciativa para desarrollar el talento de alto nivel. (2019, junio 18). AeroErmo. https://www.aeroermo.com/home/swap-de-talentos-una-iniciativa-para-desarrollar-el-talento-de-alto-nivel/
+
+de prensa Colsubsidio, S. (2020, octubre 26). Talent swap: experiencia entre Bayer y Unilever. Xposible.com. https://xposible.com/articulos/talent-swap-experiencia-entre-bayer-y-unilever/
+
+Talent Swap. (2023, julio 29). Youtube. https://www.youtube.com/watch?v=oMajdf2P4WM
 
 # 3. Specific requirements
 
