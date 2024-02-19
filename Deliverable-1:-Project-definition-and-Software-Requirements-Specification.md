@@ -289,7 +289,31 @@ Connects the database directly to the user via messages. Linked to both Data Int
 
 ## 3.6. Design constraints
 
--???
+> Integration with Existing Human Resources Systems: 
+
+The platform must be compatible and integrate effectively with existing human resources systems in participating companies. This limits design options, as the interface and functionality must align with pre-existing structures and technologies.
+
+> Regulatory and Regulatory Compliance:
+
+The platform must comply with labor regulations and data protection regulations in the jurisdictions where it operates. These restrictions impose immovable limits on how sensitive data is managed, stored, and shared, directly influencing security and privacy design.
+
+> Scalability to Handle Sustained Growth:
+
+The platform must be scalable to handle sustained growth in users and vacancies. This restriction limits design options, as the architecture and infrastructure must be prepared to scale without significant performance degradation.
+
+> Security Requirements:
+
+Data security is a fundamental constraint. The platform must implement robust security measures, such as end-to-end encryption and authentication protocols, to protect sensitive user and business information.
+
+> Compatibility with Technological Diversity:
+
+Since participating companies may have a variety of technological environments, the platform must be compatible with different devices and operating systems. This imposes restrictions on the design of the user interface and user experience.
+
+> Clear Documentation for Integration:
+
+The platform should provide clear and complete documentation to facilitate integration with other applications and services. This restriction influences API structuring and the availability of detailed information to third-party developers.
+
+These design constraints are intended to guide the development of Talent Swap, ensuring that the system complies with external standards, regulations, and project-specific limitations.
 
 # 4. Video
 
