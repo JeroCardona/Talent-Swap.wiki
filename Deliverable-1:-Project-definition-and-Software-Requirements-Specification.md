@@ -320,7 +320,7 @@ The platform should provide clear and complete documentation to facilitate integ
 These design constraints are intended to guide the development of Talent Swap, ensuring that the system complies with external standards, regulations, and project-specific limitations.
 
 # 4. Video
-https://youtu.be/6uG4NRDqNrA?si=FGbavoBUxW1KvyOP
+https://youtu.be/EnxP_N8Gv50?si=UfVoK9r5GDL9XSLE
 
 # 5. Project management
 [Github Repository](https://github.com/JeroCardona/Talent-Swap)
