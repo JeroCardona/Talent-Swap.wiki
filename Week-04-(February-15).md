@@ -5,8 +5,11 @@
 
 >Valentina Giraldo Noreña:
 * What did you do last week?
+I defined 5 functional requirements to implement within the platform dividing them by SPRINTS.
 * What are you going to do this week? 
+Implement the requirement that was assigned to me and finalize with details of the first deliverable and the first minimum viable, plus review the next thing to do. 
 * Were there any obstacles along the way?
+Starting to work on web development, since I had not done it before in a subject, but more than an obstacle, it was a learning challenge. 
 
 >Verónica Zapata Vargas:
 * What did you do last week?
