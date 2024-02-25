@@ -4,8 +4,10 @@
 * Were there any obstacles along the way? I was not very familiar with the frontend and even more so with django, so I had to learn the basics in a hurry but I finally managed to understand and execute my part of the code correctly.
 
 >Valentina Giraldo Noreña:
-* What did you do last week?
+* What did you do last week? 
+I made my functional requirement, besides coupling it to the platform and verifying the operation of everything in a synchronous way. 
 * What are you going to do this week? 
+Define the weekly to be clear about the next tasks to be performed, in addition to making the assessment of delivery one, emphasizing constant improvement.
 * Were there any obstacles along the way?
 
 >Verónica Zapata Vargas:
