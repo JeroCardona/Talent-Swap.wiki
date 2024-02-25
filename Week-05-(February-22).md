@@ -7,8 +7,9 @@
 * What did you do last week? 
 I made my functional requirement, besides coupling it to the platform and verifying the operation of everything in a synchronous way. 
 * What are you going to do this week? 
-Define the weekly to be clear about the next tasks to be performed, in addition to making the assessment of delivery one, emphasizing constant improvement.
+The initial platform product was presented along with an explanation of our need and solution. 
 * Were there any obstacles along the way?
+* There are always nerves when presenting, but my team and I are preparing ourselves, and it was a challenge to learn a few things about HTML and Django, a language and framework I had not worked with before.
 
 >Verónica Zapata Vargas:
 * What did you do last week?
