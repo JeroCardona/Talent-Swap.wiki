@@ -1,8 +1,8 @@
 >Jerónimo Cardona Osorio:
-What did you do last week? 
+What did you do last week? Define 5 functional requirements of the system, in addition to completing the domain model and high-level design
 
-What are you going to do this week? .
-Were there any obstacles along the way? 
+What are you going to do this week? Implement my assigned requirement in the project code and finish with the documentation of the first delivery of the project
+Were there any obstacles along the way? I had no particular obstacles
 >Valentina Giraldo Noreña:
 What did you do last week?
 What are you going to do this week? 
