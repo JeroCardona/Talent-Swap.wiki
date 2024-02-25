@@ -9,7 +9,7 @@ I made my functional requirement, besides coupling it to the platform and verify
 * What are you going to do this week? 
 The initial platform product was presented along with an explanation of our need and solution. 
 * Were there any obstacles along the way?
-* There are always nerves when presenting, but my team and I are preparing ourselves, and it was a challenge to learn a few things about HTML and Django, a language and framework I had not worked with before.
+There are always nerves when presenting, but my team and I are preparing ourselves, and it was a challenge to learn a few things about HTML and Django, a language and framework I had not worked with before.
 
 >Verónica Zapata Vargas:
 * What did you do last week?
