@@ -12,9 +12,9 @@ The initial platform product was presented along with an explanation of our need
 There are always nerves when presenting, but my team and I are preparing ourselves, and it was a challenge to learn a few things about HTML and Django, a language and framework I had not worked with before.
 
 >Verónica Zapata Vargas:
-* What did you do last week?
-* What are you going to do this week? 
-* Were there any obstacles along the way?
+* What did you do last week? We defined the most important requirements for the project.
+* What are you going to do this week? We start the development of the app, add some functionality to it, my part was the integration to provide the options of choosing the speciality of the person.
+* Were there any obstacles along the way? I dont have much time
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? Finish defining requirements and organizing them by importance in order to begin development. Finalize High-level desing and pitch. Start thinking about the Minimum Viable Product presentation. Set up the initian project template based on the first workshop adapted to TalentSwap.
