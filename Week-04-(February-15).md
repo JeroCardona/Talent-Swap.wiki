@@ -12,9 +12,9 @@ Implement the requirement that was assigned to me and finalize with details of t
 Starting to work on web development, since I had not done it before in a subject, but more than an obstacle, it was a learning challenge. 
 
 >Verónica Zapata Vargas:
-* What did you do last week?
-* What are you going to do this week? 
-* Were there any obstacles along the way?
+* What did you do last week? On the last we, we've begun the process of brainstorming ideas for the project in order to identify 20 key requirements for the application. While there's still much more to consider, this marks an important starting point in our development journey.
+* What are you going to do this week? We need to start defining the most important requirements for it.
+* Were there any obstacles along the way? There is so much things to do regarding the project to achieve our own expectations.
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? Aid in the generation of general and fundamental requirements. Singling out a few database and utilization requirements, specially useful for the SRS format.
