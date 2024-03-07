@@ -10,7 +10,7 @@
 
 * FR06. The platform SHALL PROVIDE a chat functionality BETWEEN users and companies, PROVIDING a platform for ongoing interaction and negotiation throughout the exchange process. 
 
-* FR07. Users SHALL HAVE the option TO UPLOAD AND REVIEW contracts OR agreements tailored to the specific needs of both parties involved in the exchange. 
+* FR07. The web app SHALL PROVIDE users WITH THE ABILITY TO UPLOAD contracts OR agreements for other parties to evaluate.
 
 * FR08. A feedback mechanism SHALL BE integrated INTO the platform, allowing users TO PROVIDE reviews AND ratings based on their experiences during the exchange. 
 
