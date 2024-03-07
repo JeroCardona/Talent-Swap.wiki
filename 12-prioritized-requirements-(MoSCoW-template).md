@@ -1,4 +1,4 @@
-* FR01. The platform SHALL SUPPORT user authentication incluiding sign-up funcionality 
+* FR01. The web app SHALL SUPPORT user authentication incluiding sign-up funcionality 
 
 * FR02. WHILE user is registering the platform SHALL PROVIDE the user WITH THE ABILITY TO record their academic AND employment information  especially their work interests 
 
@@ -6,9 +6,9 @@
 
 * FR04. AFTER entering the web application the platform SHALL DISPLAY all the available exchange vacancies incluiding the details of each one 
 
-* FR05. The platform SHALL MATCH employees with companies based ON qualifications, skills, AND company needs. 
+* FR05. The web app SHALL MATCH employees with companies based ON qualifications, skills, AND company needs. 
 
-* FR06. The platform SHALL PROVIDE a chat functionality BETWEEN users and companies, PROVIDING a platform for ongoing interaction and negotiation throughout the exchange process. 
+* FR06. The web app  SHALL PROVIDE the users app WITH THE ABILITY TO  COMMUNICATE BETWEEN them, PROVIDING a chat for ongoing interaction and negotiation throughout the exchange process. 
 
 * FR07. The web app SHALL PROVIDE users WITH THE ABILITY TO UPLOAD contracts OR agreements for other parties to evaluate.
 
