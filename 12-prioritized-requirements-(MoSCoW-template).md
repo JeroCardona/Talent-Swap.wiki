@@ -12,9 +12,9 @@
 
 * FR07. The web app SHALL PROVIDE users WITH THE ABILITY TO UPLOAD contracts OR agreements for other parties to evaluate.
 
-* FR08. A feedback mechanism SHALL BE integrated INTO the web app, allowing users TO PROVIDE reviews AND ratings based on their experiences during the exchange. 
+* FR08. The web app SHALL PROVIDE users WITH THE ABILITY TO REVIEW previously uploaded contracts with the objective of reaching an agreement.
 
-* FR9. IF users agree to the provision of the service and the provisions of the contract, THEN the platform SHOULD provide a confirmation by means of a terms and conditions button selection. 
+* FR09. IF users agree to the provision of the service and the provisions of the contract, THEN the platform SHOULD provide a confirmation by means of a terms and conditions button selection. 
 
 * FR10. WHILE the user is registering, the platform SHALL allow users to add multimedia elements to their profiles, such as images, videos or links to relevant projects. 
 
