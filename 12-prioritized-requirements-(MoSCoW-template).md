@@ -6,9 +6,9 @@
 
 * FR04. AFTER entering the web application the platform SHALL DISPLAY all the available exchange vacancies incluiding the details of each one 
 
-* FR05. The platform SHALL IMPLEMENT an algorithm TO match employees with companies based ON qualifications, skills, AND company needs. 
+* FR05. The platform SHALL MATCH employees with companies based ON qualifications, skills, AND company needs. 
 
-* FR06. The platform SHALL FACILITATE seamless communication BETWEEN users and companies, PROVIDING a platform for ongoing interaction and negotiation throughout the exchange process. 
+* FR06. The platform SHALL PROVIDE a chat functionality BETWEEN users and companies, PROVIDING a platform for ongoing interaction and negotiation throughout the exchange process. 
 
 * FR07. Users SHALL HAVE the option TO UPLOAD AND REVIEW contracts OR agreements tailored to the specific needs of both parties involved in the exchange. 
 
