@@ -1,1 +1,3 @@
-![Captura de pantalla 2024-03-07 213241](https://github.com/JeroCardona/Talent-Swap/assets/111713044/235336f9-720e-4d84-bce4-a710295ec026)
+
+![Deployment Diagram](https://github.com/JeroCardona/Talent-Swap/assets/115591890/545c893f-f6fd-423f-ae99-9b4d95ecd2cc)
+
