@@ -1,7 +1,7 @@
 >Jerónimo Cardona Osorio:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way?
+*What did you do last week? With my colleagues, we conducted the first presentation of the talent swap project, including the business pitch and a code implementation.
+*What are you going to do this week? I will conduct workshop 2, which includes the implementation of Bootstrap, database management, and some additional data that significantly enhances the web app we are working on.
+*Were there any obstacles along the way? I believe the main obstacle is the lack of experience with these new tools, so learning to use and implement them in a project at such an accelerated pace can be a bit challenging.
 
 >Valentina Giraldo Noreña:
 * What did you do last week? 
