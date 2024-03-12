@@ -1,1 +1,1 @@
-![image](https://github.com/JeroCardona/Talent-Swap/assets/111713044/fe52a133-4ff7-400b-a684-32ba6ced214e)
+![image](https://github.com/JeroCardona/Talent-Swap/assets/111713044/91011e8d-5caf-40cb-8473-2dbb02608adc)
