@@ -5,8 +5,11 @@
 
 >Valentina Giraldo Noreña:
 * What did you do last week? 
+We had the first Talent-Swap project delivery and sustentation.
 * What are you going to do this week? 
+This week is to work on the workshop 2 of class on Django and the use of other libraries and with this help the second SPRINT of the project.
 * Were there any obstacles along the way?
+For me the main obstacle is time, since I have more subjects I must also respond to them. 
 
 >Verónica Zapata Vargas:
 * What did you do last week? 
