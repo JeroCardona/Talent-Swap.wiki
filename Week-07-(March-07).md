@@ -4,9 +4,12 @@ Jerónimo Cardona Osorio:
 * Were there any obstacles along the way? I would say that, as an obstacle, correctly implementing each diagram tailored to our project is a challenge.
 
 >Valentina Giraldo Noreña:
-* What did you do last week? 
+* What did you do last week?
+I delivered workshop 2, which was a challenge due to the small mistakes I made.
 * What are you going to do this week? 
+This week we will start with the design and planning of the project, since in the class they will explain to us what the second delivery consists of.
 * Were there any obstacles along the way?
+My biggest obstacle, as I have said before, is the time, since for example the next week and the week after I have midterm, quizzes and presentations, so everything comes together and become different responsibilities at the same time.
 
 >Verónica Zapata Vargas:
 * What did you do last week? 
