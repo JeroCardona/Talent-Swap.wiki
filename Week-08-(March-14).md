@@ -1,7 +1,7 @@
 >Jerónimo Cardona Osorio: 
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? start with the planing of the deliverable 2
+* What are you going to do this week? start with the program of the web app
+* Were there any obstacles along the way? time
 
 >Valentina Giraldo Noreña: 
 * What did you do last week? 
