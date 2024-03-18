@@ -17,6 +17,9 @@ I have had some technical problems in starting with the implementation of my req
 * Were there any obstacles along the way? - Time
 
 >Juan Andrés Montoya Galeano: 
-* What did you do last week? 
-* What are you going to do this week?
-* Were there any obstacles along the way? 
+* What did you do last week? <br>
+Discuss and aid in the creation of deployment and component diagrams.
+* What are you going to do this week? <br>
+Start development of the communication function of TalentSwap. Decide between a chat functionality and an asynchronic comment section.
+* Were there any obstacles along the way? <br>
+The real-time chat functionality proved to be too complex for me to tackle at this time. It’s usually developed as a standalone application. I couldn’t find any examples where a real-time chat was implemented into an already existing project.
