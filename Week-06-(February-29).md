@@ -17,6 +17,9 @@ For me the main obstacle is time, since I have more subjects I must also respond
 * Were there any obstacles along the way?  - Time
 
 >Juan Andrés Montoya Galeano:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way?
+* What did you do last week? <br>
+Add the choice to type in detailed info about TalentSwap’s users when creating an account to access the app.
+* What are you going to do this week? <br>
+Solve workshop #2 and theorize ways to implement database population and navigation menus to the project.
+* Were there any obstacles along the way?<br>
+Balancing time with other subjects. Specifically with another project like this one. Dividing my attention in two, by having to learn aspects of development tools catered to two different projects.
