@@ -12,9 +12,9 @@ This week is to work on the workshop 2 of class on Django and the use of other l
 For me the main obstacle is time, since I have more subjects I must also respond to them. 
 
 >Verónica Zapata Vargas:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? - We start the development of the app, add some functionality to it, my part was the integration to provide the options of choosing the speciality of the person.
+* What are you going to do this week? - We made the workshop 2 on class to learn how to use some libraries
+* Were there any obstacles along the way?  - Time
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? 
