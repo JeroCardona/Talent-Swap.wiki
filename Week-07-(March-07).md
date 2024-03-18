@@ -12,9 +12,9 @@ This week we will start with the design and planning of the project, since in th
 My biggest obstacle, as I have said before, is the time, since for example the next week and the week after I have midterm, quizzes and presentations, so everything comes together and become different responsibilities at the same time.
 
 >Verónica Zapata Vargas:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? - We made the workshop 2 on class to learn how to use some libraries
+* What are you going to do this week? - I help with the mockups of the project to develop the design further
+* Were there any obstacles along the way? - Time 
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? 
