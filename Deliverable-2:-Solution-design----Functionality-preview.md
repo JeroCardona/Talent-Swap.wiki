@@ -22,15 +22,11 @@
 
 
 # 2. Mockups
+![image](https://github.com/JeroCardona/Talent-Swap/assets/115591890/d0bb3081-8f40-40f9-888b-535531733283)
+![image](https://github.com/JeroCardona/Talent-Swap/assets/115591890/78c0e7f5-4b03-4a6e-b9e6-653aa5396fb9)
+![image](https://github.com/JeroCardona/Talent-Swap/assets/115591890/25e5df23-e14a-4308-94a2-7a5bfdac774e)
 
-[Represent graphically (at wireframe or mockup level) each of the views or windows of the solution, keeping in mind that the graphs should implicitly answer the following questions:
-1. What? The main content groups. 
-2. Where? The structure of the information. 
-3. How? The basic description and visualization of the user-interface interaction.
 
-Guidelines and examples:
-https://www.mockplus.com/blog/post/wireframe-mockup-prototype-selection-of-prototyping-tools
-https://brainhub.eu/blog/difference-between-wireframe-mockup-prototype/]
 
 ***
 
