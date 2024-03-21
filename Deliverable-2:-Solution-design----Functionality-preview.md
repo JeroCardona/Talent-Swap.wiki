@@ -3,9 +3,7 @@
 
 ## 1.1. Deployment Diagram
 
-
-![Deployment Diagram](https://github.com/JeroCardona/Talent-Swap/assets/115591890/8e2656a0-f5d8-4c2e-99b0-a31c07d49683)
-
+![image](https://github.com/JeroCardona/Talent-Swap/assets/111713044/3a1141d0-f0f2-41e7-82dd-6f5378db62a2)
 
 
 ## 1.2. Component Diagram 
