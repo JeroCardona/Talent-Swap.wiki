@@ -37,8 +37,7 @@
 
 # 4. Video
 
-https://youtu.be/EnxP_N8Gv50?si=UfVoK9r5GDL9XSLE
-
+https://youtu.be/o1_qIzbl7ZM?si=IuFVTSnXB3FTjeVq
 
 # 5. Project management 
 
