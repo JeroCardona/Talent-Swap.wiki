@@ -1,4 +1,8 @@
 ## For delivery 1
+
+### Product Vision
+![Vision Board](https://github.com/JeroCardona/Talent-Swap/assets/115591890/383b9629-5280-4975-9807-24d977b15177)
+
 ### 20 requirements
 * The platform SHALL SUPPORT user authentication incluiding sign-up funcionality
 * WHILE user is registering the platform SHALL PROVIDE the user WITH THE ABILITY TO record their academic AND employment information especially their work interests
