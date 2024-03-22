@@ -227,3 +227,26 @@ Discuss and aid in the creation of deployment and component diagrams.
 Start development of the communication function of TalentSwap. Decide between a chat functionality and an asynchronic comment section.
 * Were there any obstacles along the way? <br>
 The real-time chat functionality proved to be too complex for me to tackle at this time. It’s usually developed as a standalone application. I couldn’t find any examples where a real-time chat was implemented into an already existing project.
+
+### Week 09 (March 21)
+>Jerónimo Cardona Osorio:
+* What did you do last week? 
+* What are you going to do this week? 
+* Were there any obstacles along the way? 
+
+>Valentina Giraldo Noreña:
+* What did you do last week?
+Together with my group we defined details of delivery number 2, I also continued with the implementation of my requirement in code, I also prepared the pitch, since in this presentation it was up to me.
+* What are you going to do this week?
+This week I will start with the corrections and suggestions given in the presentation, also the requirements to be developed for the third delivery will be divided and the group retrospective of the work will be done.
+* Were there any obstacles along the way?
+I have not had as such obstacles but delays, since I am still learning the structure with which Django is designed, in addition to manipulate the database of this has been a challenge.
+
+>Verónica Zapata Vargas:
+* What did you do last week? 
+* What are you going to do this week? 
+* Were there any obstacles along the way? 
+
+>Juan Andrés Montoya Galeano:
+* What did you do last week? 
+* What are you going to do this week?
