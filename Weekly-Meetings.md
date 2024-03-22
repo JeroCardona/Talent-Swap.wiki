@@ -1,3 +1,4 @@
+### Week 01 (January 25)
 > Jerónimo Cardona Osorio:
 * What did you do last week?
 I created several project options to discuss in class with my teammates and thus decide the project to work on during the semester
