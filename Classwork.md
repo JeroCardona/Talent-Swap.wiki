@@ -75,6 +75,6 @@
 ![imagen](https://github.com/JeroCardona/Talent-Swap/assets/115591890/232b09d1-5191-4e7c-b073-17927b991d94)
 
 ### Pitch
-* "Imagine a world where businesses can unlock exponential growth by sharing their most valuable asset: their talent. Introducing TalentSwap, the groundbreaking platform revolutionizing the way companies collaborate and learn from one another. With TalentSwap, both large and small businesses can seamlessly trade employees, fostering a dynamic exchange of development tactics, workplace values, and industry insights.
+"Imagine a world where businesses can unlock exponential growth by sharing their most valuable asset: their talent. Introducing TalentSwap, the groundbreaking platform revolutionizing the way companies collaborate and learn from one another. With TalentSwap, both large and small businesses can seamlessly trade employees, fostering a dynamic exchange of development tactics, workplace values, and industry insights.
 
 By facilitating this exchange, TalentSwap accelerates the growth of both parties involved, driving innovation and collective advancement for humanity as a whole. Join us in reshaping the future of work and unleashing the full potential of your team with TalentSwap. It's time to change how we work and make a meaningful impact on the world of work. Ready to join the revolution? Discover what TalentSwap can do for you in just a few clicks."
