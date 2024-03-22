@@ -70,3 +70,6 @@
 * Contracts must be confirmed by both users (employee and company).
 
 ![Domain Model](https://github.com/JeroCardona/Talent-Swap/assets/115591890/43ca724d-ade6-4c8d-b2fc-1bb1a1cf1552)
+
+### High level-designed
+![imagen](https://github.com/JeroCardona/Talent-Swap/assets/115591890/232b09d1-5191-4e7c-b073-17927b991d94)
