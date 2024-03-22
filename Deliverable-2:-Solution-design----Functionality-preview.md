@@ -17,7 +17,9 @@ Authentication, vacancies, communication, rating, and user/company are our web a
 
 ## 1.3. Data Model
 
-![Data Model](https://github.com/JeroCardona/Talent-Swap/assets/115591890/ee440be2-24b5-48f2-a067-182c855473e6)
+![Data Model](https://github.com/JeroCardona/Talent-Swap/assets/115591890/cb542439-33ad-4beb-bf56-886b9841e337)
+
+Our system utilizes a data model that efficiently organizes information to provide a seamless experience for our users. In this model, each user has a profile that includes their personal information, interests, and role in the system. Vacancies represent available opportunities, with details such as title, description, and duration. When a user expresses interest in a vacancy, our system finds matches between the user's interests and the vacancy description. This is recorded as a 'match', making it easier for users to find relevant opportunities. Additionally, users can interact through conversations about vacancies, which may lead to the creation of contracts to formalize agreements. In summary, our data model is designed to connect users with the right opportunities efficiently and transparently.
 
 
 
@@ -42,10 +44,7 @@ https://youtu.be/o1_qIzbl7ZM?si=IuFVTSnXB3FTjeVq
 
 # 5. Project management 
 
-•	Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?).
-•	Report Sprint retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?). 
-•	Develop class assignments and add them to the wiki. 
-•	Requirements with updated status, tasks, and responsible individuals.
+https://github.com/JeroCardona/Talent-Swap/wiki
 
 
 ***
