@@ -4,7 +4,7 @@
 
 > What should we start doing (process improvements)?
 
-* We should initiate more collaborative work sessions where team members can work together simultaneously, both on project documentation and programming tasks. These joint sessions can enhance synergy, foster creativity, and streamline the workflow, leading to more efficient and effective project outcomes.
+* We should initiate more collaborative work sessions where team members can work together simultaneously, both on project documentation and programming tasks. These joint sessions can enhance coupling, foster creativity, and streamline the workflow, leading to more efficient and effective project outcomes.
 
 > What should we stop doing (process problems and bottlenecks)?
 
