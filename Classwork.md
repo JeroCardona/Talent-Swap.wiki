@@ -103,3 +103,6 @@ By facilitating this exchange, TalentSwap accelerates the growth of both parties
 
 #### Component Diagram
 ![image](https://github.com/JeroCardona/Talent-Swap/assets/111713044/91011e8d-5caf-40cb-8473-2dbb02608adc)
+
+#### Data Model
+![Data Model](https://github.com/JeroCardona/Talent-Swap/assets/115591890/d803bfc6-1ea2-47c2-9e42-451ca1105227)
