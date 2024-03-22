@@ -84,7 +84,7 @@
 By facilitating this exchange, TalentSwap accelerates the growth of both parties involved, driving innovation and collective advancement for humanity as a whole. Join us in reshaping the future of work and unleashing the full potential of your team with TalentSwap. It's time to change how we work and make a meaningful impact on the world of work. Ready to join the revolution? Discover what TalentSwap can do for you in just a few clicks."
 
 
-### 2) For delivery 2
+## 2) For delivery 2
 
 #### Deployment Diagram
 ![image](https://github.com/JeroCardona/Talent-Swap/assets/111713044/15aafb19-215b-4eee-867e-ca9481ffa30c)
