@@ -1,3 +1,4 @@
+### Retrospective 2
 > What should we keep doing (best practices)?
 
 * We should continue to maintain effective communication among all team members to promptly address doubts, provide mutual support, and facilitate group feedback that allows for more informed decision-making and continuous improvement of the final product. This includes keeping communication channels open and scheduling regular meetings to discuss project progress, identify obstacles, and collaborate on solutions.
