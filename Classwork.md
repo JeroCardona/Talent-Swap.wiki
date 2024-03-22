@@ -1,3 +1,4 @@
+## 12 prioritized requirements (MoSCoW template)
 * FR01. The web app SHALL SUPPORT user authentication incluiding sign-up funcionality 
 
 * FR02. WHILE user is registering the platform SHALL PROVIDE the user WITH THE ABILITY TO record their academic AND employment information  especially their work interests 
