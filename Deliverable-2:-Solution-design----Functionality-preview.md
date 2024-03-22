@@ -12,7 +12,8 @@ The first node, in the upper left corner, presents the Operating System. Windows
 
 ![image](https://github.com/JeroCardona/Talent-Swap/assets/111713044/91011e8d-5caf-40cb-8473-2dbb02608adc)
 
-
+The component diagram is conformed by 5 modules, with possible functions inside each one. 
+Authentication, vacancies, communication, rating, and user/company are our web app modules. Each one of these serves a specific function described through relations the adjacent circles connected to each module and to each other according to their dependency, represented by the arrows in the diagram
 
 ## 1.3. Data Model
 
