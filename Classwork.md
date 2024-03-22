@@ -3,7 +3,7 @@
 #### Product Vision
 ![Vision Board](https://github.com/JeroCardona/Talent-Swap/assets/115591890/383b9629-5280-4975-9807-24d977b15177)
 
-### 20 requirements
+#### 20 requirements
 * The platform SHALL SUPPORT user authentication incluiding sign-up funcionality
 * WHILE user is registering the platform SHALL PROVIDE the user WITH THE ABILITY TO record their academic AND employment information especially their work interests
 * AFTER the user finishes their registration the platform SHALL BE ABLE TO send TOWARDS TO the database the user's profile
@@ -25,7 +25,7 @@
 * DURING the time of consolidation of a service, the platform SHALL ALLOW for an evaluation system in which companies will determine the knowledge of the candidates through tests, interviews and/or projects.
 * DURING the consolidation time of a service, the system SHOULD DISPLAY on the screen the status of the request, alternating between reviewing, accepted or denied.
 
-### 12 prioritized requirements (MoSCoW template)
+#### 12 prioritized requirements (MoSCoW template)
 * FR01. The web app SHALL SUPPORT user authentication incluiding sign-up funcionality 
 
 * FR02. WHILE user is registering the platform SHALL PROVIDE the user WITH THE ABILITY TO record their academic AND employment information  especially their work interests 
@@ -50,7 +50,7 @@
 
 * FR12. The web app SHALL PROVIDE  employed users WITH THE ABILITY TO REVIEW vacancies based on their experiences after the exchange.
 
-### Domain Model
+#### Domain Model
 > Entities: 
 * User
 * Vacancy
@@ -75,10 +75,10 @@
 
 ![Domain Model](https://github.com/JeroCardona/Talent-Swap/assets/115591890/43ca724d-ade6-4c8d-b2fc-1bb1a1cf1552)
 
-### High Level-Designed
+#### High Level-Designed
 ![imagen](https://github.com/JeroCardona/Talent-Swap/assets/115591890/232b09d1-5191-4e7c-b073-17927b991d94)
 
-### Pitch
+#### Pitch
 "Imagine a world where businesses can unlock exponential growth by sharing their most valuable asset: their talent. Introducing TalentSwap, the groundbreaking platform revolutionizing the way companies collaborate and learn from one another. With TalentSwap, both large and small businesses can seamlessly trade employees, fostering a dynamic exchange of development tactics, workplace values, and industry insights.
 
 By facilitating this exchange, TalentSwap accelerates the growth of both parties involved, driving innovation and collective advancement for humanity as a whole. Join us in reshaping the future of work and unleashing the full potential of your team with TalentSwap. It's time to change how we work and make a meaningful impact on the world of work. Ready to join the revolution? Discover what TalentSwap can do for you in just a few clicks."
