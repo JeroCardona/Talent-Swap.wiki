@@ -95,3 +95,8 @@ By facilitating this exchange, TalentSwap accelerates the growth of both parties
 > What should we stop doing (process problems and bottlenecks)?
 
 * We need to stop adding documentation only a few days before the final project delivery. Instead, we should establish a continuous and proactive documentation process from the project's outset, including the regular creation and updating of technical documents, requirements, and specifications. This will help us avoid last-minute work accumulation and ensure complete, accurate, and high-quality documentation. Additionally, we should stop delaying important decisions and address issues promptly to avoid delays and blockages in project progress.
+
+### 2) For delivery 2
+
+#### Deployment Diagram
+![image](https://github.com/JeroCardona/Talent-Swap/assets/111713044/15aafb19-215b-4eee-867e-ca9481ffa30c)
