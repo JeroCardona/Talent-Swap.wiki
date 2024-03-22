@@ -1,7 +1,7 @@
 >Jerónimo Cardona Osorio: 
-* What did you do last week? start with the planing of the deliverable 2
-* What are you going to do this week? start with the program of the web app
-* Were there any obstacles along the way? time
+* What did you do last week? Last week, I focused on planning Deliverable 2, outlining tasks and milestones.
+* What are you going to do this week? This week, I'm starting the web app's programming.
+* Were there any obstacles along the way? Time management was a challenge due to multiple tasks.
 
 >Valentina Giraldo Noreña: 
 * What did you do last week? 
