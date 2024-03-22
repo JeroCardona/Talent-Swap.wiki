@@ -44,8 +44,8 @@ https://youtu.be/o1_qIzbl7ZM?si=IuFVTSnXB3FTjeVq
 
 # 5. Project management 
 
-https://github.com/JeroCardona/Talent-Swap/wiki
-https://github.com/users/JeroCardona/projects/1
+* https://github.com/JeroCardona/Talent-Swap/wiki
+* https://github.com/users/JeroCardona/projects/1
 
 
 ***
