@@ -273,6 +273,27 @@ I have not had as such obstacles but delays, since I am still learning the struc
 * What are you going to do this week?
 * Were there any obstacles along the way? 
 
+### Week 11 (April 4)
+>Jerónimo Cardona Osorio:
+* What did you do last week? 
+* What are you going to do this week? 
+* Were there any obstacles along the way? 
+
+>Valentina Giraldo Noreña:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+>Verónica Zapata Vargas:
+* What did you do last week? 
+* What are you going to do this week? 
+* Were there any obstacles along the way? 
+
+>Juan Andrés Montoya Galeano:
+* What did you do last week? 
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
 ### Week 12 (April 11)
 >Jerónimo Cardona Osorio:
 * What did you do last week? 
