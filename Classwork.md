@@ -22,7 +22,7 @@
 * IF users agree to the provision of the service and the provisions of the contract, THEN the platform SHOULD provide a confirmation by means of a terms and conditions button selection.
 * AFTER the user logs on to the platform, THEN platform SHALL ALLOW users and/or candidates TO SEARCH AND APPLY TO job openings and/or talent exchange available on the platform.
 * WHILE the user is registering, the platform SHALL allow users to add multimedia elements to their profiles, such as images, videos or links to relevant projects.
-* DURING the time of consolidation of a service, the platform SHALL ALLOW for an evaluation system in which companies will determine the knowledge of the candidates through tests, interviews and/or projects.
+* The web app SHALL PROVIDE the company user with information about the work experience of all registered employee users.
 * DURING the consolidation time of a service, the system SHOULD DISPLAY on the screen the status of the request, alternating between reviewing, accepted or denied.
 
 #### 12 prioritized requirements (MoSCoW template)
@@ -44,7 +44,7 @@
 
 * FR09. IF users agree to the provision of the service and the provisions of the contract, THEN the web app SHOULD SEND a confirmation. 
 
-* FR10. WHILE the user is registering, the web app SHALL ALLOW employee users to add multimedia elements to their profiles, such as images, videos or links to relevant projects. 
+* FR10. The web app SHALL PROVIDE the company user with information about the work experience of all registered employee users.
 
 * FR11. DURING the consolidation time of a service, the system SHOULD DISPLAY on the screen the status of the request, alternating between reviewing, accepted or denied. 
 
