@@ -17,6 +17,8 @@ Authentication, vacancies, communication, rating, and user/company are our web a
 
 ## 1.3. Data Model
 
+![Data Model](https://github.com/JeroCardona/Talent-Swap/assets/115591890/16a93fa4-2a1f-46c8-8735-44d8a307c296)
+
 
 Our system utilizes a data model that efficiently organizes information to provide a seamless experience for our users. In this model, each user has a profile that includes their personal information, interests, and role in the system. Vacancies represent available opportunities, with details such as title, description, and duration. When a user expresses interest in a vacancy, our system finds matches between the user's interests and the vacancy description. This is recorded as a 'match', making it easier for users to find relevant opportunities. Additionally, users can interact through conversations about vacancies, which may lead to the creation of contracts to formalize agreements. In summary, our data model is designed to connect users with the right opportunities efficiently and transparently.
 
@@ -24,10 +26,20 @@ Our system utilizes a data model that efficiently organizes information to provi
 
 
 # 2. Corporate Image
-Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an
-isotype, logotype, logo, etc.), the Slogan, and screenshots of the main interfaces of the product in which it
-is evident that the elements of your brand identity are already integrated
 
+## Logo
+
+![Logo](https://github.com/JeroCardona/Talent-Swap/assets/115591890/b1508c89-4c6f-4f0f-b12c-043e0b1209bd)
+
+## Slogan
+
+![Slogan](https://github.com/JeroCardona/Talent-Swap/assets/115591890/c894a627-9008-4681-b490-d100049d25d9)
+
+## Main Interfaces
+
+![Main Interfaces (1)](https://github.com/JeroCardona/Talent-Swap/assets/115591890/11525f39-ee99-4c35-a897-cac3c89e16d0)
+![Main Interfaces (2)](https://github.com/JeroCardona/Talent-Swap/assets/115591890/15d725d1-409a-4b37-b991-8fccfdb3552e)
+![Main Interfaces (3)](https://github.com/JeroCardona/Talent-Swap/assets/115591890/97801553-a487-4ab1-92ff-54843660eb08)
 
 ***
 
@@ -40,32 +52,25 @@ is evident that the elements of your brand identity are already integrated
 
 # 4. Video
 
-Add the link to the video, ensuring access (YouTube, Vimeo).
- All members must appear at some point in the video.
- Length of the video: 00:04:00 to 00:05:00 minutes.
-Video structure:
-1. Pitch, presented by ONE of the members [00:01:00 minute].
-*  Team members
-*  Project name
-*  Problem
-*  Solution
-*  Where you are and where you want to go.
-2. Brief explanation (but not reading) of the requirements addressed for this delivery [00:01:00
-minute].
-3. Evidence of compliance with planned requirements for this iteration [00:02:00 minutes].
-4. Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].
+https://youtu.be/o1_qIzbl7ZM?si=IuFVTSnXB3FTjeVq
 
 ***
 
 # 5. Project management 
 
 ## 5.1. Backlog
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and
-responsible individuals.]
+
+https://github.com/users/JeroCardona/projects/1
+
 ## 5.2. Weekly Meetings
-[Record weekly meetings (each student should answer: What did you do last week? What are you going
-to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be
-recorded. Follow-up activities with project managers should be participated in and recorded].
+
+https://github.com/JeroCardona/Talent-Swap/wiki/Weekly-Meetings
+
+![Weekly (3)](https://github.com/JeroCardona/Talent-Swap/assets/115591890/e5827535-3a11-40dd-a75e-5d3c09c9bad7)
+![Weekly (2)](https://github.com/JeroCardona/Talent-Swap/assets/115591890/956b9beb-1fff-42e4-afa9-48e3d51851d2)
+![Weekly (1)](https://github.com/JeroCardona/Talent-Swap/assets/115591890/89ccbb3b-c562-486b-a3f7-7ad38a883f6a)
+
+
 ## 5.3. Retrospective
 [Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to
 do (best practices)? What should we start doing (process improvements)? What should we stop doing
