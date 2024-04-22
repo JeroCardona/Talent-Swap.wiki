@@ -3,7 +3,7 @@
 
 ## 1.1. Deployment Diagram
 
-![image](https://github.com/JeroCardona/Talent-Swap/assets/111713044/d4ac7dd4-7d3e-49a8-88bf-1c7a367bd4e6)
+![Captura de pantalla 2024-04-21 203822](https://github.com/JeroCardona/Talent-Swap/assets/111713044/dc560448-8fda-4b36-8616-605d6667e6af)
 
 The deployment diagram shows the software elements to be implemented in our web app.
 The first node, in the upper left corner, presents the Operating System. Windows, in this case, through various web browsers such as Google Chrome, Firefox, and Opera. On the right side, another node shows the server in which we plan to deploy the app. Google Cloud in this case. Inside, we can see the different languages, frameworks, libraries, functions of our app and database operation
