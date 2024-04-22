@@ -259,9 +259,9 @@ I have not had as such obstacles but delays, since I am still learning the struc
 * Were there any obstacles along the way? 
 
 >Valentina Giraldo Noreña:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? We defined as a team the requirements for this delivery, and we also socialized about what we could improve.
+* What are you going to do this week? We will do workshop 3 in P1 class, and with it we will strengthen our knowledge about the use of artificial intelligence in our projects and work models. 
+* Were there any obstacles along the way? For the moment I have not had any specific obstacle, but rather a delay in my homework, since the lack of time limits to a certain extent the time I have to dedicate to the project.
 
 >Verónica Zapata Vargas:
 * What did you do last week? 
@@ -280,9 +280,9 @@ I have not had as such obstacles but delays, since I am still learning the struc
 * Were there any obstacles along the way? 
 
 >Valentina Giraldo Noreña:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? We did p1 workshop 3, which was based on artificial intelligence and the use of API KEYS.
+* What are you going to do this week? I will be doing part 2 of workshop number 3 of the integrative project one subject, also I will be looking for information about the proper use of artificial intelligence. 
+* Were there any obstacles along the way? What always determines a limitation is time, since due to different situations there has been a greater flow of activities within the other subjects I am studying.
 
 >Verónica Zapata Vargas:
 * What did you do last week? 
@@ -301,9 +301,9 @@ I have not had as such obstacles but delays, since I am still learning the struc
 * Were there any obstacles along the way? 
 
 >Valentina Giraldo Noreña:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? I completed part 2 of P1 workshop 3, plus I learned a bit more about how to make a movie recommender. 
+* What are you going to do this week? After receiving feedback from the teacher, we will talk about this and discuss the suggestions put into this grade to see how they could be implemented. We will also comply with what will be explained in class about deliverable 3 and what is contained in it. 
+* Were there any obstacles along the way? I found the use of API KEYS an obstacle, since it generated an authentication error that with the help of my colleagues I was able to solve, but not in the best way, since the key was exposed when I uploaded it to my github.
 
 >Verónica Zapata Vargas:
 * What did you do last week? 
@@ -322,9 +322,9 @@ I have not had as such obstacles but delays, since I am still learning the struc
 * Were there any obstacles along the way? 
 
 >Valentina Giraldo Noreña:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? The logo of the web application was made, the color range was chosen and the font to be implemented was also chosen.
+* What are you going to do this week? Implement my requirement and correct the diagrams together with my team for this deliverable 3
+* Were there any obstacles along the way? This week I think it has been more the time to coordinate with my team, since everyone has different activities, either a heavy flow or a heavy load academically speaking or on the contrary, a demanding work responsibility, since one of our colleagues is working in a new job.
 
 >Verónica Zapata Vargas:
 * What did you do last week? 
