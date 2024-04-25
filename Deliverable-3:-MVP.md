@@ -17,7 +17,7 @@ Authentication, vacancies, communication, rating, and user/company are our web a
 
 ## 1.3. Data Model
 
-![Data Model](https://github.com/JeroCardona/Talent-Swap/assets/115591890/16a93fa4-2a1f-46c8-8735-44d8a307c296)
+![image](https://github.com/JeroCardona/Talent-Swap/assets/115591890/4118ec00-5fa2-4091-9e62-81420af05d7b)
 
 
 Our system utilizes a data model that efficiently organizes information to provide a seamless experience for our users. In this model, each user has a profile that includes their personal information, interests, and role in the system. Vacancies represent available opportunities, with details such as title, description, and duration. When a user expresses interest in a vacancy, our system finds matches between the user's interests and the vacancy description. This is recorded as a 'match', making it easier for users to find relevant opportunities. Additionally, users can interact through conversations about vacancies, which may lead to the creation of contracts to formalize agreements. In summary, our data model is designed to connect users with the right opportunities efficiently and transparently.
