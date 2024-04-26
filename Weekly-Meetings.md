@@ -250,8 +250,11 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? 
+ I focused on my assigned tasks within the second sprint, ensuring they were completed to the best of my abilities. I also prepared for the stakeholder presentation by refining my specific contributions to the project and gathering any necessary data or materials.
 * What are you going to do this week?
+I'll be continuing to work on tasks assigned for the third sprint, making sure to meet deadlines and quality standards set by the team.
 * Were there any obstacles along the way? 
+I encountered a few technical challenges during the second sprint, but I managed to overcome them with some problem-solving and collaboration with my teammates.
 
 ### Week 10 (March 28)
 >Jerónimo Cardona Osorio:
@@ -271,8 +274,11 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? 
+Take note of the second sprint's feedback and make the necessary adjustments for the future of the project.
 * What are you going to do this week?
+I will issue the first part of the workshop on integrating the GPT API into a Django project, sharing insights and best practices with the team. Additionally, I'll aid on requirement refining for the upcoming third sprint, ensuring they align closely with our project goals and stakeholder feedback.
 * Were there any obstacles along the way? 
+There weren't any significant obstacles last week.
 
 ### Week 11 (April 4)
 >Jerónimo Cardona Osorio:
@@ -291,9 +297,13 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 * Were there any obstacles along the way? The time
 
 >Juan Andrés Montoya Galeano:
-* What did you do last week? 
+* What did you do last week?
+First part of workshop #3
 * What are you going to do this week?
+Second part of workshop #3 as well as planning the desired changes to be made to the project alongside the to-be-added functionality.
 * Were there any obstacles along the way?
+There weren't any significant obstacles last week.
+
 
 ### Week 12 (April 11)
 >Jerónimo Cardona Osorio:
@@ -312,9 +322,12 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 * Were there any obstacles along the way? The time
 
 >Juan Andrés Montoya Galeano:
-* What did you do last week? 
+* What did you do last week?
+Project planning and delivery of workshop #3 on it's entirety.
 * What are you going to do this week?
-* Were there any obstacles along the way? 
+Define "brand identity" in terms of logo, slogan, color palette and general "feel" that we want to express with our design.
+* Were there any obstacles along the way?
+Second part of workshop #3 was a little bit trickier to get right.
 
 ### Week 13 (April 18)
 >Jerónimo Cardona Osorio:
@@ -328,14 +341,17 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 * Were there any obstacles along the way? This week I think it has been more the time to coordinate with my team, since everyone has different activities, either a heavy flow or a heavy load academically speaking or on the contrary, a demanding work responsibility, since one of our colleagues is working in a new job.
 
 >Verónica Zapata Vargas:
-* What did you do last week? We development more the concept of the project about the design of this one
-* What are you going to do this week? Implementation of the requirement I choose and the design of the main screens
+* What did you do last week? We further developed the concept of the project's design
+* What are you going to do this week? Implementation of the requirement I chose and design of the main pages
 * Were there any obstacles along the way? The time
 
 >Juan Andrés Montoya Galeano:
-* What did you do last week? 
+* What did you do last week?
+Define brand identity as well as begin development on assigned requirements.
 * What are you going to do this week?
+Continue development up until the meeting with the teacher to assess how appropriate or useful are the currently defined requirements.
 * Were there any obstacles along the way?
+Opinion differences about brand identity and Artificial Intelligence limitations on illustration.
 
 ### Week 14 (April 25)
 >Jerónimo Cardona Osorio:
@@ -347,3 +363,16 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 * What did you do last week? We presented deliverable 3 of the project, which was satisfactory since we met all the proposed requirements and they worked very well.
 * What are you going to do this week? Plan for the next delivery and also provide feedback on the presentation and the comments that arose during the presentation. 
 * Were there any obstacles along the way? There was no obstacle as such, but there were some suggestions for improvements that could be made within the web application.
+
+>Verónica Zapata Vargas:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+>Juan Andrés Montoya Galeano:
+* What did you do last week?
+Develop the application status requirement.
+* What are you going to do this week?
+Complete overhaul of application system for motives of order and future ease of use.
+* Were there any obstacles along the way?
+Code was quite disorganized.
