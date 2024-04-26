@@ -23,3 +23,18 @@
 > What should we stop doing (process problems and bottlenecks)?
 
 * We need to cease postponing our weekly meetings for extended periods. Regular and timely meetings are crucial for keeping everyone updated, addressing emerging issues promptly, and maintaining project momentum. By adhering to a consistent meeting schedule, we can ensure better coordination, communication, and progress tracking throughout the project lifecycle.
+
+### Retrospective 3
+> What should we keep doing (best practices)?
+
+* We should continue working as a team, as it greatly benefited us. Being well-informed about each other's progress enhanced learning and error correction.
+
+> What should we start doing (process improvements)?
+
+* We should start organizing meetings to delve deeper into front-end design, an area that most of us have not explored extensively yet.
+
+> What should we stop doing (process problems and bottlenecks)?
+
+* We should stop leaving the implementation of requirements for the same week as the delivery presentation, as it creates unnecessary pressure and may lead to rushed work.
+
+
