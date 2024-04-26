@@ -230,9 +230,9 @@ The real-time chat functionality proved to be too complex for me to tackle at th
 
 ### Week 09 (March 21)
 >Jerónimo Cardona Osorio:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? We conducted feedback for delivery number two and prepared for delivery number three by dividing requirements and other documentation.
+* What are you going to do this week? We will continue working on preparation for delivery number three, finalizing documentation, and completing assigned requirements.
+* Were there any obstacles along the way? There were no significant obstacles, although there was some complexity in dividing and assigning requirements for the upcoming delivery.
 
 >Valentina Giraldo Noreña:
 * What did you do last week?
@@ -255,9 +255,9 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 
 ### Week 10 (March 28)
 >Jerónimo Cardona Osorio:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? We completed the first part of Workshop 3 in class, which involved connecting a ChatGPT API to the MovieReviews test project.
+* What are you going to do this week? We will continue with Workshop 3, progressing to the second part, which involves adding a recommendations field using the ChatGPT API.
+* Were there any obstacles along the way? There were no notable obstacles during this week.
 
 >Valentina Giraldo Noreña:
 * What did you do last week? We defined as a team the requirements for this delivery, and we also socialized about what we could improve.
@@ -276,9 +276,9 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 
 ### Week 11 (April 4)
 >Jerónimo Cardona Osorio:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? We completed the second part of Workshop 3, which involved adding a recommendations field using the ChatGPT API.
+* What are you going to do this week? We will focus on reviewing and improving the implementation of recommendations, as well as preparing for the next phase of the project.
+* Were there any obstacles along the way? We encountered some technical challenges when working with the ChatGPT API, but we overcame them through team collaboration.
 
 >Valentina Giraldo Noreña:
 * What did you do last week? We did p1 workshop 3, which was based on artificial intelligence and the use of API KEYS.
@@ -297,9 +297,9 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 
 ### Week 12 (April 11)
 >Jerónimo Cardona Osorio:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? We defined the brand identity of our project Talent Swap, including the logo, color palette, font, and slogan
+* What are you going to do this week? We will implement the brand identity across all areas of the project, ensuring it is cohesive and well-integrated.
+* Were there any obstacles along the way? There were no major obstacles, although making decisions about the brand identity required an iterative process and team discussion. 
 
 >Valentina Giraldo Noreña:
 * What did you do last week? I completed part 2 of P1 workshop 3, plus I learned a bit more about how to make a movie recommender. 
@@ -318,9 +318,9 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 
 ### Week 13 (April 18)
 >Jerónimo Cardona Osorio:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? Each team member began implementing selected requirements into the project code, including myself.
+* What are you going to do this week? We will continue implementing assigned requirements, ensuring smooth communication and collaboration among team members. 
+* Were there any obstacles along the way? We faced some technical challenges integrating new requirements with existing code, but we were able to resolve them with team help and additional research.
 
 >Valentina Giraldo Noreña:
 * What did you do last week? The logo of the web application was made, the color range was chosen and the font to be implemented was also chosen.
@@ -336,3 +336,9 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 * What did you do last week? 
 * What are you going to do this week?
 * Were there any obstacles along the way?
+
+### Week 14 (April 25)
+>Jerónimo Cardona Osorio:
+* What did you do last week? We presented delivery 3 of the project, showcasing the new features added by the implemented requirements and a new view in the HTML design.
+* What are you going to do this week? We will focus on collecting and analyzing feedback received during the presentation, as well as starting to plan and assign tasks for the next stage of the project. 
+* Were there any obstacles along the way? Although the presentation was successful, some areas for improvement were identified during the Q&A session, which we will address in the next iteration of the project.
