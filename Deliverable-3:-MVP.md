@@ -66,6 +66,8 @@ https://github.com/users/JeroCardona/projects/1
 
 https://github.com/JeroCardona/Talent-Swap/wiki/Weekly-Meetings
 
+* Meetings with the Product Owner -->
+
 ![Weekly (3)](https://github.com/JeroCardona/Talent-Swap/assets/115591890/e5827535-3a11-40dd-a75e-5d3c09c9bad7)
 ![Weekly (2)](https://github.com/JeroCardona/Talent-Swap/assets/115591890/956b9beb-1fff-42e4-afa9-48e3d51851d2)
 ![Weekly (1)](https://github.com/JeroCardona/Talent-Swap/assets/115591890/89ccbb3b-c562-486b-a3f7-7ad38a883f6a)
