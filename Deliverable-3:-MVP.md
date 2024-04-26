@@ -52,7 +52,7 @@ Our system utilizes a data model that efficiently organizes information to provi
 
 # 4. Video
 
-https://youtu.be/o1_qIzbl7ZM?si=IuFVTSnXB3FTjeVq
+https://youtu.be/0PkTPEzfi7g?si=pJI1vSuChPPou9sj
 
 ***
 
