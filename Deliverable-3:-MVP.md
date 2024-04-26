@@ -72,9 +72,15 @@ https://github.com/JeroCardona/Talent-Swap/wiki/Weekly-Meetings
 
 
 ## 5.3. Retrospective
-[Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to
-do (best practices)? What should we start doing (process improvements)? What should we stop doing
-(process problems and bottlenecks)?]
+
+What should we continue to do (best practices)?
+We should continue working as a team, as it greatly benefited us. Being well-informed about each other's progress enhanced learning and error correction.
+
+What should we start doing (process improvements)?
+We should start organizing meetings to delve deeper into front-end design, an area that most of us have not explored extensively yet.
+
+What should we stop doing (process problems and bottlenecks)?
+We should stop leaving the implementation of requirements for the same week as the delivery presentation, as it creates unnecessary pressure and may lead to rushed work.
 
 
 ***
