@@ -342,3 +342,8 @@ Last week, my team and I delved into the finer points of our second delivery, wh
 * What did you do last week? We presented delivery 3 of the project, showcasing the new features added by the implemented requirements and a new view in the HTML design.
 * What are you going to do this week? We will focus on collecting and analyzing feedback received during the presentation, as well as starting to plan and assign tasks for the next stage of the project. 
 * Were there any obstacles along the way? Although the presentation was successful, some areas for improvement were identified during the Q&A session, which we will address in the next iteration of the project.
+
+>Valentina Giraldo Noreña:
+* What did you do last week? We presented deliverable 3 of the project, which was satisfactory since we met all the proposed requirements and they worked very well.
+* What are you going to do this week? Plan for the next delivery and also provide feedback on the presentation and the comments that arose during the presentation. 
+* Were there any obstacles along the way? There was no obstacle as such, but there were some suggestions for improvements that could be made within the web application.
