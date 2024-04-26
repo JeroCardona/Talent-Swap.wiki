@@ -244,8 +244,9 @@ I have not had as such obstacles but delays, since I am still learning the struc
 
 >Verónica Zapata Vargas:
 * What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+Last week, my team and I delved into the finer points of our second delivery, while I dedicated time to advancing my code implementation.
+* What are you going to do this week? To refine the second delivery, we could conduct a thorough review of all aspects of the delivered project, including implemented functionalities, code quality, and compliance with requirements. We can gather feedback and suggestions received during the presentation and work on their implementation.
+* Were there any obstacles along the way? The time
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? 
@@ -264,9 +265,9 @@ I have not had as such obstacles but delays, since I am still learning the struc
 * Were there any obstacles along the way? For the moment I have not had any specific obstacle, but rather a delay in my homework, since the lack of time limits to a certain extent the time I have to dedicate to the project.
 
 >Verónica Zapata Vargas:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? Review of delivery 2 and how to improve for delivery 3
+* What are you going to do this week? Workshop 3 about AI
+* Were there any obstacles along the way? The time
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? 
@@ -285,9 +286,9 @@ I have not had as such obstacles but delays, since I am still learning the struc
 * Were there any obstacles along the way? What always determines a limitation is time, since due to different situations there has been a greater flow of activities within the other subjects I am studying.
 
 >Verónica Zapata Vargas:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? We did workshop 3
+* What are you going to do this week? We have a second delivery for workshop 3 and start looking for improvement of the project
+* Were there any obstacles along the way? The time
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? 
@@ -306,9 +307,9 @@ I have not had as such obstacles but delays, since I am still learning the struc
 * Were there any obstacles along the way? I found the use of API KEYS an obstacle, since it generated an authentication error that with the help of my colleagues I was able to solve, but not in the best way, since the key was exposed when I uploaded it to my github.
 
 >Verónica Zapata Vargas:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? We finished workshop 3 part 1 and 2
+* What are you going to do this week? Start the delivery 3, design things
+* Were there any obstacles along the way? The time
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? 
@@ -327,9 +328,9 @@ I have not had as such obstacles but delays, since I am still learning the struc
 * Were there any obstacles along the way? This week I think it has been more the time to coordinate with my team, since everyone has different activities, either a heavy flow or a heavy load academically speaking or on the contrary, a demanding work responsibility, since one of our colleagues is working in a new job.
 
 >Verónica Zapata Vargas:
-* What did you do last week? 
-* What are you going to do this week? 
-* Were there any obstacles along the way? 
+* What did you do last week? We development more the concept of the project about the design of this one
+* What are you going to do this week? Implementation of the requirement I choose and the design of the main screens
+* Were there any obstacles along the way? The time
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week? 
