@@ -2,18 +2,24 @@
 ***
 | Campo | Valor |
 | --------------|-------------|
-| RF1 |  |
-| RF2 | Crear Estados y Facturas |
-| RF3 | User |
-| RF4 | 1 | 
-| RF5 | 1 |
-| RF5 | 1 |
-| RF5 | 1 |
-| RF5 | 1 |
-| RF5 | 1 |
-| RF5 | 1 |
-| RF5 | 1 |
-| RF5 | 1 |
+| RF1  |  |
+| RF2  | Crear Estados y Facturas |
+| RF3  | User |
+| RF4  | 1 | 
+| RF5  | 1 |
+| RF6  | 1 |
+| RF7  | 1 |
+| RF8  | 1 |
+| RF9  | 1 |
+| RF10 | 1 |
+| RF11 | 1 |
+| RF11 | 1 |
+| RF11 | 1 |
+| RF11 | 1 |
+| RF11 | 1 |
+| RF11 | 1 |
+| RF11 | 1 |
+| RF11 | 1 |
 
 
 
