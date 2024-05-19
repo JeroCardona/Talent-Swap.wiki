@@ -80,9 +80,9 @@ Our system utilizes a data model that efficiently organizes information to provi
 
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) 
 | --------------|-------------| -------------|
-| RF1  |   | |
-| RF2  |   | |
-| RF3  |   | |
+| "Dificil de manejar, muy desorganizada."  | This was before frontend development was implemented on it's entirety. An stylized page is a lot easier to navigate. | Yes |
+| "Depronto una manera de que la página haga todos los trámites necesarios entre uno como empleado y la empresa."  | An actual real-time chat system between employee and company. This solution still wouldn't cover the observation completely. Any functionality regarding potentially classified information may touch into legal terrain, which is out of the project's scope. | No |
+| ? | ? | ? |
 
 
 ***
