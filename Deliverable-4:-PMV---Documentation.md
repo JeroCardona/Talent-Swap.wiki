@@ -6,28 +6,28 @@
 | Requirement identifier | Requirement | Developed (Yes / No) 
 | --------------|-------------| -------------|
 | RF1  | The web application SHALL SUPPORT user authentication including sign-up functionality. | Yes |
-| RF2  | The company user SHALL BE ABLE TO UPLOAD the vacancies that their company has available for an exchange. | Yes |
-| RF3  | WHILE user is registering the web application SHALL PROVIDE the user WITH THE ABILITY TO record their academic AND employment information especially their work interests. | Yes |
+| RF2  | WHILE user is registering the web application SHALL PROVIDE the user WITH THE ABILITY TO record their academic AND employment information especially their work interests. | Yes |
+| RF3  | The company user SHALL BE ABLE TO UPLOAD the vacancies that their company has available for an exchange. | Yes |
 | RF4  | AFTER entering the web application, it will SHALL DISPLAY all the available exchange vacancies including the details of each one. | Yes |
 | RF5  | The employee user SHALL BE ABLE TO APPLY to the vacancies, ONLY IF it's available. | Yes |
 | RF6  | The web app SHALL MATCH employees with companies based ON qualifications, skills, AND company needs. | Yes |
-| RF -  | The web app SHALL PROVIDE the users app WITH THE ABILITY TO COMMUNICATE BETWEEN them, PROVIDING a chat for ongoing interaction and negotiation throughout the exchange process. | No |
-| RF7 | A feedback mechanism SHALL BE integrated INTO the platform, allowing users TO PROVIDE reviews AND ratings based on their experiences during the exchange. | Yes |
+| RF7  | The web app SHALL PROVIDE the users app WITH THE ABILITY TO COMMUNICATE BETWEEN them, PROVIDING a chat for ongoing interaction and negotiation throughout the exchange process. | No |
 | RF8  | The web app SHALL PROVIDE users WITH THE ABILITY TO UPLOAD contracts OR agreements for other parties to evaluate. | Yes |
 | RF9  | IF users agree to the provision of the service and the provisions of the contract, THEN the web app SHOULD SEND a confirmation. | Yes |
-| RF - | WHILE the user is registering, the web app SHALL ALLOW employee users to add multimedia elements to their profiles, such as images, videos or links to relevant projects. | - |
-| RF10 | The web app SHALL PROVIDE the company user with information about the work experience of all registered employee users. | Yes |
+| RF10 | WHILE the user is registering, the web app SHALL ALLOW employee users to add multimedia elements to their profiles, such as images, videos or links to relevant projects. | - |
 | RF11 | DURING the consolidation time of a service, the system SHOULD DISPLAY on the screen the status of the request, alternating between reviewing, accepted or denied. | Yes |
 | RF12 | The web app SHALL PROVIDE employed users WITH THE ABILITY TO REVIEW vacancies based on their experiences after the exchange. | Yes |
-| RF13 | IF the user makes changes to their information THEN the platform SHALL UPDATE the user's profile in the database | - |
-| RF - | The platform SHALL PROVIDE real-time notifications AND updates TO users regarding the status of their applications, matches, AND any relevant communications from participating companies. | No |
-| RF14 | The web app SHALL SHOW the user's information. | - |
-| RF15 | Users SHALL BE ABLE TO SEARCH for companies OR employees using advanced search AND filtering. | Yes |
-| RF16 | The platform SHALL FEATURE a user-friendly interface that allows for easy navigation AND access to relevant information. | - |
-| RF17 | IF users agree to the provision of the service and the provisions of the contract, THEN the platform SHOULD provide a confirmation by means of a terms and conditions button selection. | |
-| RF18 | WHILE the user is registering, the platform SHALL allow users to add multimedia elements to their profiles, such as images, videos or links to relevant projects. | - |
-| RF19 | DURING the time of consolidation of a service, the platform SHALL ALLOW for an evaluation system in which companies will determine the knowledge of the candidates through tests, interviews and/or projects. | - |
-| RF20 | DURING the consolidation time of a service, the system SHOULD DISPLAY on the screen the status of the request, alternating between reviewing, accepted or denied. | Yes |
+| RF13 | The platform SHALL FEATURE a user-friendly interface that allows for easy navigation AND access to relevant information. | - |
+| RF14 | The platform SHALL PROVIDE real-time notifications AND updates TO users regarding the status of their applications, matches, AND any relevant communications from participating companies. | No |
+| RF15 | A feedback mechanism SHALL BE integrated INTO the platform, allowing users TO PROVIDE reviews AND ratings based on their experiences during the exchange. | Yes |
+| RF16 | IF users agree to the provision of the service and the provisions of the contract, THEN the platform SHOULD provide a confirmation by means of a terms and conditions button selection. | - |
+| RF17 | AFTER the user logs on to the platform, THEN platform SHALL ALLOW users and/or candidates TO SEARCH AND APPLY TO job openings and/or talent exchange available on the platform. | Yes |
+| RF18 | DURING the time of consolidation of a service, the platform SHALL ALLOW for an evaluation system in which companies will determine the knowledge of the candidates through tests, interviews and/or projects. | - |
+| RF - | IF the user makes changes to their information THEN the platform SHALL UPDATE the user's profile in the database | - |
+| RF - | The web app SHALL SHOW the user's profile with their submitted information | - |
+| RF - | Users SHALL BE ABLE TO SEARCH for companies OR employees using advanced search AND filtering. | Yes |
+| RF - | The web app SHALL PROVIDE the company user with information about the work experience of all registered employee users. | Yes |
+| RF - | The platform SHALL FEATURE a user-friendly interface that allows for easy navigation AND access to relevant information. | - |
 
 
 
