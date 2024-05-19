@@ -241,7 +241,6 @@ Connects the database directly to the user via messages. Linked to both Data Int
 
 * FR18. DURING the time of consolidation of a service, the platform SHALL ALLOW for an evaluation system in which companies will determine the knowledge of the candidates through tests, interviews and/or projects.
 
-* FR19. DURING the consolidation time of a service, the system SHOULD DISPLAY on the screen the status of the request, alternating between reviewing, accepted or denied.
 
 
 ## 3.3. Usability requirements
