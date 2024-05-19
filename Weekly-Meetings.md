@@ -376,3 +376,78 @@ Develop the application status requirement.
 Complete overhaul of application system for motives of order and future ease of use.
 * Were there any obstacles along the way?
 Code was quite disorganized.
+
+### Week 15 (May 2)
+>Jerónimo Cardona Osorio:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+>Valentina Giraldo Noreña:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+>Verónica Zapata Vargas:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+
+>Juan Andrés Montoya Galeano:
+* What did you do last week?
+Overhaul the vacancy application system and interface, as well as the application status alert message.
+* What are you going to do this week?
+Sort out details on the admin page of the project
+* Were there any obstacles along the way?
+Various other projects from other subjects take up a lot of my time
+
+### Week 16 (May 9)
+>Jerónimo Cardona Osorio:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+>Valentina Giraldo Noreña:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+>Verónica Zapata Vargas:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+
+>Juan Andrés Montoya Galeano:
+* What did you do last week?
+Minor changes in the admin page and planning of the project's last sprint.
+* What are you going to do this week?
+Start development on the search function for TalentSwap's users database
+* Were there any obstacles along the way?
+Not this week.
+
+### Week 17 (May 16)
+>Jerónimo Cardona Osorio:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+>Valentina Giraldo Noreña:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+>Verónica Zapata Vargas:
+* What did you do last week?
+* What are you going to do this week?
+* Were there any obstacles along the way?
+
+
+>Juan Andrés Montoya Galeano:
+* What did you do last week?
+Begin development on the search function for users
+* What are you going to do this week?
+Finish the filter function for users and add it to vacancies as well. Prepare the pitch for the last presentation of the project.
+* Were there any obstacles along the way?
+I don't find "preparing a pitch" very enticing. It feels fake and forced. I'm more of a conversationalist than a public speaker. 
