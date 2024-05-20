@@ -76,22 +76,18 @@ Our system utilizes a data model that efficiently organizes information to provi
 
 # 4. Usability analysis
 
-[Perform a usability analysis of the solution. Capture information of users interacting with the solution and fill in the following table.]
-
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) 
 | --------------|-------------| -------------|
 | "Dificil de manejar, muy desorganizada."  | This was before frontend development was implemented on it's entirety. An stylized page is a lot easier to navigate. | Yes |
 | "Depronto una manera de que la página haga todos los trámites necesarios entre uno como empleado y la empresa."  | An actual real-time chat system between employee and company. This solution still wouldn't cover the observation completely. Any functionality regarding potentially classified information may touch into legal terrain, which is out of the project's scope. | No |
-| ? | ? | ? |
+| "¿Y uno después de aplicar cómo sabe si lo aceptan o no?" | An "applied vacancies" tab exclusive to each user. Or a functionality that sends an email directly to the user's mail whenever an offer is either accepted or rejected. | Yes |
 
 
 ***
 
 # 5. Future work
 
-[Indicate what additional functionalities could be included in the future in the proposed solution.]
-
-***
+Real-time chat, emailing system, SMS system, Vacancy matching based on AI instead of word-matching, company statistics about applicant comments, feelings and ratings, also making use of AI; evolution to a micro-service architectrue, expanding the scope of the project, not only to connect companies to each other, but also to work as some kind of "hub", or even a learning centre where companies directly educate both independent workers and other companies employees on the needs and skills they're seeking.
 
 # 6. Repository
 
