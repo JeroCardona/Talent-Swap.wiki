@@ -385,8 +385,11 @@ Code was quite disorganized.
 
 >Valentina Giraldo Noreña:
 * What did you do last week?
+Review vacancy rating and user and company views.
 * What are you going to do this week?
+Review details to improve code implementation.
 * Were there any obstacles along the way?
+At the moment there was no specific one, only that I wanted to implement a star system for rating and I had several problems, so I chose to implement another way.
 
 >Verónica Zapata Vargas:
 * What did you do last week?
@@ -410,8 +413,11 @@ Various other projects from other subjects take up a lot of my time
 
 >Valentina Giraldo Noreña:
 * What did you do last week?
+We planned the last SPRINT, and I also corrected some details of order in the code.
 * What are you going to do this week?
+I will start with the requirement to display profiles.
 * Were there any obstacles along the way?
+I didn't have any obstacles, since I have had a good time.
 
 >Verónica Zapata Vargas:
 * What did you do last week?
@@ -435,8 +441,11 @@ Not this week.
 
 >Valentina Giraldo Noreña:
 * What did you do last week?
+Start the development of the last requirements for this delivery.
 * What are you going to do this week?
+Finish improving and updating the web application with the new requirements.
 * Were there any obstacles along the way?
+Had some problems with being able to visualize the profiles in a correct way.
 
 >Verónica Zapata Vargas:
 * What did you do last week?
