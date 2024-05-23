@@ -115,7 +115,7 @@ https://github.com/users/JeroCardona/projects/1
 
 ## 8.2. Weekly Meetings
 
-[Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be recorded. Follow-up activities with project managers should be participated in and recorded].
+https://github.com/JeroCardona/Talent-Swap/wiki/Weekly-Meetings
 
 ## 8.3. Retrospective
 
