@@ -111,7 +111,7 @@ Video structure:
 
 ## 8.1. Backlog
 
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.] 
+https://github.com/users/JeroCardona/projects/1
 
 ## 8.2. Weekly Meetings
 
