@@ -81,8 +81,8 @@ Real-time chat, emailing system, SMS system, Vacancy matching based on AI instea
 
 # 6. Repository
 1. `Clona el repositorio en tu ordenador, para que tu `rama local contenga el contenido de aquella rama.
-2. Instala las `dependencias y librerías´´ ubicadas en `requirements.txt´, para ello ejecuta el archivo.
-3. Verifica que se haya descargado todo correctamente con el comando pip list.
+2. Instala las `dependencias y librerías´ ubicadas en `requirements.txt´, para ello ejecuta el archivo.
+3. Verifica que se haya descargado todo correctamente con el comando `pip list´.
 4. Aplica las `migraciones´ correspondientes ejecutando el comando `python manage.py makemigrations´.
 5. Confirma las migraciones con el comando Python manage.py migrate.
 6. Ahora bien, ejecuta el comando `python manage.py runserver´ para poner en funcionamiento la aplicación web.
