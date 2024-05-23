@@ -15,7 +15,7 @@
 | RF10 | WHILE the user is registering, the web app SHALL ALLOW employee users to add multimedia elements to their profiles, such as images, videos or links to relevant projects. | - |
 | RF11 | DURING the consolidation time of a service, the system SHOULD DISPLAY on the screen the status of the request, alternating between reviewing, accepted or denied. | Yes |
 | RF12 | The web app SHALL PROVIDE employed users WITH THE ABILITY TO REVIEW vacancies based on their experiences after the exchange. | Yes |
-| RF13 | The platform SHALL FEATURE a user-friendly interface that allows for easy navigation AND access to relevant information. | - |
+| RF13 | The platform SHALL FEATURE a user-friendly interface that allows for easy navigation AND access to relevant information. | Yes |
 | RF14 | The platform SHALL PROVIDE real-time notifications AND updates TO users regarding the status of their applications, matches, AND any relevant communications from participating companies. | No |
 | RF15 | A feedback mechanism SHALL BE integrated INTO the platform, allowing users TO PROVIDE reviews AND ratings based on their experiences during the exchange. | Yes |
 | RF16 | IF users agree to the provision of the service and the provisions of the contract, THEN the platform SHOULD provide a confirmation by means of a terms and conditions button selection. | - |
