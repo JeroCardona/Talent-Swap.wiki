@@ -80,15 +80,15 @@ Our system utilizes a data model that efficiently organizes information to provi
 Real-time chat, emailing system, SMS system, Vacancy matching based on AI instead of word-matching, company statistics about applicant comments, feelings and ratings, also making use of AI; evolution to a micro-service architectrue, expanding the scope of the project, not only to connect companies to each other, but also to work as some kind of "hub", or even a learning centre where companies directly educate both independent workers and other companies employees on the needs and skills they're seeking.
 
 # 6. Repository
-1. `Clona el repositorio en tu ordenador, para que tu `rama local contenga el contenido de aquella rama.
-2. Instala las `dependencias y librerías´ ubicadas en `requirements.txt´, para ello ejecuta el archivo.
-3. Verifica que se haya descargado todo correctamente con el comando `pip list´.
-4. Aplica las `migraciones´ correspondientes ejecutando el comando `python manage.py makemigrations´.
-5. Confirma las migraciones con el comando Python manage.py migrate.
-6. Ahora bien, ejecuta el comando `python manage.py runserver´ para poner en funcionamiento la aplicación web.
-7. Accede a `localhost:8000´ desde el navegador de tu preferiencia.
+1. Clona el repositorio en tu ordenador, para que tu rama local contenga el contenido de aquella rama.
+2. Instala las `dependencias y librerías` ubicadas en `requirements.txt`, para ello ejecuta el archivo.
+3. Verifica que se haya descargado todo correctamente con el comando `pip list`.
+4. Aplica las `migraciones` correspondientes ejecutando el comando `python manage.py makemigrations`.
+5. Confirma las migraciones con el comando `python manage.py migrate`.
+6. Ahora bien, ejecuta el comando `python manage.py runserver` para poner en funcionamiento la aplicación web.
+7. Accede a `localhost:8000` desde el navegador de tu preferiencia.
 
-**
+
 
 # 7.  Video
 
