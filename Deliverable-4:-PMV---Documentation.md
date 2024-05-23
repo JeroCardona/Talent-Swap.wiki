@@ -1,8 +1,6 @@
 # 1. Project requirements 
 ***
 
-[List all functional requirements from Deliverable 1 and indicate which were developed and which were not. If new requirements were defined in the project's development, add them to this table as well. The requirements must be written in the correct format.]
-
 | Requirement identifier | Requirement | Developed (Yes / No) 
 | --------------|-------------| -------------|
 | RF1  | The web application SHALL SUPPORT user authentication including sign-up functionality. | Yes |
@@ -38,15 +36,7 @@
 
 
 # 2. Infographic
-
-Make an Infographic of the Product/Service, which should contain the following parts:
-1. 	Product Name
-2.	Authors + University
-3.	Problem it solves
-4.	Product description
-5.	Innovation, Differentiators, Product Benefits
-
-
+![Prototipo de Dispositivo Movil Inicio de Sesion Degradado Minimalista Amarillo y Verde (1)](https://github.com/JeroCardona/Talent-Swap/assets/111713044/072f3c59-540a-45a9-8935-eabb9598beee)
 
 ***
 
