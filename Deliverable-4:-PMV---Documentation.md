@@ -80,15 +80,17 @@ Our system utilizes a data model that efficiently organizes information to provi
 Real-time chat, emailing system, SMS system, Vacancy matching based on AI instead of word-matching, company statistics about applicant comments, feelings and ratings, also making use of AI; evolution to a micro-service architectrue, expanding the scope of the project, not only to connect companies to each other, but also to work as some kind of "hub", or even a learning centre where companies directly educate both independent workers and other companies employees on the needs and skills they're seeking.
 
 # 6. Repository
+ `print('Hello, world!')`
 
+`Clona el repositorio en tu ordenador, para que tu `rama local contenga el contenido de aquella rama.
+Instala las `dependencias y librerías´´ ubicadas en `requirements.txt´, para ello ejecuta el archivo.
+Verifica que se haya descargado todo correctamente con el comando pip list.
+Aplica las `migraciones´ correspondientes ejecutando el comando `python manage.py makemigrations´.
+Confirma las migraciones con el comando Python manage.py migrate.
+Ahora bien, ejecuta el comando `python manage.py runserver´ para poner en funcionamiento la aplicación web.
+Accede a `localhost:8000´ desde el navegador de tu preferiencia.
 
-[In GitHub or AzureDevOps should be the repository with the commits of each of the members. In addition, each commit must have descriptive and clear comments (indicating which requirement is being developed). 
-
-In the README file indicate: 
-- The libraries that must be installed before running the program. The commands (with their respective parameters, if required) to install the libraries. 
-- The commands (with their respective parameters, if required) to run the program.] 
-
-***
+**
 
 # 7.  Video
 
