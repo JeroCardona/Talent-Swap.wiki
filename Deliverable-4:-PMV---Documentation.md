@@ -69,7 +69,7 @@ Our system utilizes a data model that efficiently organizes information to provi
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) 
 | --------------|-------------| -------------|
 | "Difficult to manage, very disorganized."  | This was before frontend development was implemented on it's entirety. An stylized page is a lot easier to navigate. | Yes |
-| "Depronto a way for the site to do all the necessary paperwork between you as an employee and the company."  | An actual real-time chat system between employee and company. This solution still wouldn't cover the observation completely. Any functionality regarding potentially classified information may touch into legal terrain, which is out of the project's scope. | No |
+| "Maybe a way for the site to do all the necessary paperwork between you as an employee and the company."  | An actual real-time chat system between employee and company. This solution still wouldn't cover the observation completely. Any functionality regarding potentially classified information may touch into legal terrain, which is out of the project's scope. | No |
 | "And one after applying how does one know if they accept it or not?" | An "applied vacancies" tab exclusive to each user. Or a functionality that sends an email directly to the user's mail whenever an offer is either accepted or rejected. | Yes |
 
 
