@@ -89,7 +89,7 @@ Installation
 6. Now, run the `python manage.py runserver` command to get the web application up and running.
 7. Access `localhost:8000` from the browser of your choice.
 
-Translated with DeepL.com (free version)
+
 # 7.  Video
 
 Link: https://youtu.be/0pDanta4FoQ?si=4FA8CMtTj53sgNJW
