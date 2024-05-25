@@ -80,31 +80,24 @@ Our system utilizes a data model that efficiently organizes information to provi
 Real-time chat, emailing system, SMS system, Vacancy matching based on AI instead of word-matching, company statistics about applicant comments, feelings and ratings, also making use of AI; evolution to a micro-service architectrue, expanding the scope of the project, not only to connect companies to each other, but also to work as some kind of "hub", or even a learning centre where companies directly educate both independent workers and other companies employees on the needs and skills they're seeking.
 
 # 6. Repository
-1. Clona el repositorio en tu ordenador, para que tu rama local contenga el contenido de aquella rama.
-2. Instala las `dependencias y librerías` ubicadas en `requirements.txt`, para ello ejecuta el archivo.
-3. Verifica que se haya descargado todo correctamente con el comando `pip list`.
-4. Aplica las `migraciones` correspondientes ejecutando el comando `python manage.py makemigrations`.
-5. Confirma las migraciones con el comando `python manage.py migrate`.
-6. Ahora bien, ejecuta el comando `python manage.py runserver` para poner en funcionamiento la aplicación web.
-7. Accede a `localhost:8000` desde el navegador de tu preferiencia.
+Installation 
+1. Clone the repository on your computer, so that your local branch contains the contents of that branch.
+2. Install the `dependencies and libraries` located in `requirements.txt` by running the file.
+3. Verify that everything has been downloaded correctly with the `pip list` command.
+4. Apply the corresponding `migrations` by executing the `python manage.py makemigrations` command.
+5. Confirm the migrations with the `python manage.py migrate` command.
+6. Now, run the `python manage.py runserver` command to get the web application up and running.
+7. Access `localhost:8000` from the browser of your choice.
 
-
-
+Translated with DeepL.com (free version)
 # 7.  Video
 
-Add the link to the video, ensuring access (YouTube, Vimeo). 
-All members must appear at some point in the video. 
-Length of the video: Between 00:04:00 and 00:05:00 minutes.
-
-Video structure: 
-1.	Pitch, presented by ONE of the members [00:01:00 minutes]. 
-* •	Team members 
-* •	Project name 
-* •	Problem 
-* •	Solution 
-3.	Evidence of the application's operation, highlighting the most important functionalities [00:03:00 minutes]. 
-4.	Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes]. 
-
+Link: https://youtu.be/0pDanta4FoQ?si=4FA8CMtTj53sgNJW
+Members:
+Jerónimo Cardona Osorio
+Juan Andrés Montoya Galeano
+Verónica Zapata Vargas
+Valentina Giraldo Noreña
 ***
 
 # 8.  Project Management
@@ -120,13 +113,13 @@ https://github.com/JeroCardona/Talent-Swap/wiki/Weekly-Meetings
 ## 8.3. Retrospective
 
 What should we continue to do (best practices)?
-
+Continuing to work together and with two-way communication is an excellent way to achieve the expected results within the project. Likewise, the division of tasks is indispensable for the collaboration of each of the members within the project.
 
 What should we start doing (process improvements)?
-
+We have to start learning to express ourselves with what we want to achieve and can, in addition, to highlight those skills in which we feel more confident and therefore easier to develop, and also to get out of the comfort zone a little to accept and integrate new and diverse ideas given by all team members.
 
 What should we stop doing (process problems and bottlenecks)?
-
+Miscalculate the time to implement, since we do not make a correct review of how long it will take or what we could achieve in the time I have available. 
 
 
 ***
