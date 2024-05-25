@@ -365,9 +365,10 @@ Opinion differences about brand identity and Artificial Intelligence limitations
 * Were there any obstacles along the way? There was no obstacle as such, but there were some suggestions for improvements that could be made within the web application.
 
 >Verónica Zapata Vargas:
-* What did you do last week?
-* What are you going to do this week?
+* What did you do last week? We presented deliverable 3 of the project, which was satisfactory since we met all the proposed requirements and they worked very well.
+* What are you going to do this week? We will focus on collecting and analyzing feedback received during the presentation, as well as starting to plan and assign tasks for the next stage of the project. 
 * Were there any obstacles along the way?
+Code was quite disorganized.
 
 >Juan Andrés Montoya Galeano:
 * What did you do last week?
@@ -379,9 +380,9 @@ Code was quite disorganized.
 
 ### Week 15 (May 2)
 >Jerónimo Cardona Osorio:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? Reviewed the vacancy rating system and user and company views.
+* What are you going to do this week? Review details to improve code implementation and possibly implement a new feature for the rating system.
+* Were there any obstacles along the way? Encountered issues with implementing a star rating system, which were eventually resolved by opting for a different approach.
 
 >Valentina Giraldo Noreña:
 * What did you do last week?
@@ -392,9 +393,9 @@ Review details to improve code implementation.
 At the moment there was no specific one, only that I wanted to implement a star system for rating and I had several problems, so I chose to implement another way.
 
 >Verónica Zapata Vargas:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? Overhauled the vacancy application system and interface
+* What are you going to do this week? Sort out details on the admin page of the project and ensure all functionalities are working smoothly.
+* Were there any obstacles along the way? Managed time constraints due to other project commitments.
 
 
 >Juan Andrés Montoya Galeano:
@@ -407,9 +408,9 @@ Various other projects from other subjects take up a lot of my time
 
 ### Week 16 (May 9)
 >Jerónimo Cardona Osorio:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? Planned the last sprint and corrected some code details for better organization.
+* What are you going to do this week? Start working on the requirement to display user profiles.
+* Were there any obstacles along the way? Did not face any significant obstacles, everything went smoothly.
 
 >Valentina Giraldo Noreña:
 * What did you do last week?
@@ -420,9 +421,9 @@ I will start with the requirement to display profiles.
 I didn't have any obstacles, since I have had a good time.
 
 >Verónica Zapata Vargas:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? Made minor changes to the admin page and participated in planning the project's last sprint.
+* What are you going to do this week? Begin development on the search function for the TalentSwap users database.
+* Were there any obstacles along the way? No major obstacles this week.
 
 
 >Juan Andrés Montoya Galeano:
@@ -435,9 +436,9 @@ Not this week.
 
 ### Week 17 (May 16)
 >Jerónimo Cardona Osorio:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? Started the development of the last requirements for this delivery.
+* What are you going to do this week? Finish improving and updating the web application with the new requirements.
+* Were there any obstacles along the way? Experienced some issues with correctly displaying user profiles.
 
 >Valentina Giraldo Noreña:
 * What did you do last week?
@@ -448,9 +449,9 @@ Finish improving and updating the web application with the new requirements.
 Had some problems with being able to visualize the profiles in a correct way.
 
 >Verónica Zapata Vargas:
-* What did you do last week?
-* What are you going to do this week?
-* Were there any obstacles along the way?
+* What did you do last week? Began development on the search function for users.
+* What are you going to do this week? Finish the filter function for users and add it to the vacancies section. Also, prepare the pitch for the final project presentation.
+* Were there any obstacles along the way? Found it challenging to prepare for the pitch, as it feels inauthentic and forced. Prefers conversational settings over public speaking.
 
 
 >Juan Andrés Montoya Galeano:
